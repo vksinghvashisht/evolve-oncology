@@ -1,0 +1,52 @@
+EVOLVE ONCOLOGY    /    A Datura Labs company
+02    PRECISION DRUG REPURPOSING
+Proposed research protocol    /    Draft 2    /    19 December 2026
+
+Question
+Could a drug developed for another use act on a persistent vulnerability
+in small-cell lung cancer at a tolerable human exposure?
+
+Scope
+We propose to start with public evidence only.
+This is a research plan. No completed full screen, validated therapy,
+sponsorship, regulatory approval or institutional affiliation is claimed.
+
+Proposed assessment
+1. Define the disease and exclusions in advance. Confirm rights to use each
+   source. Record the exact release, identifiers, mapping rules and dates.
+   Start with the SCLC rows in Every Cure's public MATRIX scores.
+   https://huggingface.co/datasets/everycure/matrix-scores
+2. Reconcile ingredients, grouped products and retired identifiers. Preserve
+   unscored entries, established uses and conflicting flags. Reproduce counts
+   independently. Lock the first inventory before seeing prior hypotheses.
+3. Search human SCLC evidence independently of rank. Document setting,
+   comparator, endpoint, limitations, negative studies and off-list leads.
+   Separate computational, laboratory, animal and human evidence.
+4. Assess the target, direction and dependence in relevant models. Compare
+   tumor and public normal-tissue evidence on compatible scales only.
+   Expression alone cannot demonstrate a selective drug effect.
+5. Seek independent pharmacology review of the active species, unbound
+   exposure, duration, tissue access, interactions, overlapping toxicity
+   and effects on future trial options. Document missing measurements.
+6. For each hypothesis, record alternatives and the observation that would
+   change priority. Mark further research, unresolved or set aside. A review
+   that advances no candidate is valid. Keep a dated record of revisions.
+
+Deliverable
+Request a reproducible inventory, evidence ledger, separate pharmacology
+memorandum and explicit reasons for exclusions. Evolve's 50 questions are
+independent of the external scoring system. No endorsement is implied.
+
+Governance
+A later comparison with individual observations would require a separate,
+approved process. Clinical decisions belong to the patient and treating team.
+
+Basis for this draft
+Evolve Oncology’s public research questions D9-Q4 and D10-Q4 frame the
+review of model assumptions, human evidence, exposure and safety. The
+proposed workflow and deliverables are Evolve’s draft synthesis. The public
+MATRIX data card linked above describes a possible input. These steps do
+not represent a protocol of Every Cure or an agreement with any organization.
+
+Research contact    vk@evolveoncology.org
+Please send no identifying information, records or samples.

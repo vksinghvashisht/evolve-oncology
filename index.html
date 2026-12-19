@@ -1,0 +1,1020 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8faf7">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'">
+<title>Evolve Oncology — Systems oncology research</title>
+<meta name="description" content="Explore Evolve Oncology’s 50-cluster systems oncology matrix, methods, proposed research programs and public N-of-one catalog. No participant files are available here.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23085354'/%3E%3Ccircle cx='20' cy='20' r='12' fill='%23f8faf7'/%3E%3Ccircle cx='20' cy='20' r='6' fill='%23e5774d'/%3E%3C/svg%3E">
+<style>
+:root{--ground:#f9faf6;--pale:#edf3ef;--ink:#102e32;--sub:#385457;--teal:#075d5b;--line:#c6d5cf;--rust:#a5472a;--serif:Georgia,'Times New Roman',serif;--sans:'Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--ground);font:400 1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover,.plain:hover{color:var(--rust)}
+button{font:inherit;cursor:pointer;color:inherit;border:none;background:transparent;padding:0}
+:focus-visible{outline:3px solid #d8754e;outline-offset:4px}
+::selection{background:#b9ddd3;color:#122f31}
+.container{width:min(87%,1260px);margin:0 auto}
+.skip{position:absolute;top:-100px;padding:1rem;background:white;z-index:4}.skip:focus{top:0}
+.bar,.logo,nav,.actions,.btn,.eyebrow,.sectionhead,.pager,footer .container{display:flex;align-items:center}
+header{position:relative;z-index:3;border-bottom:1px solid #15363222}
+.bar{min-height:100px;justify-content:space-between;gap:1rem}
+.logo{text-decoration:none;gap:.67rem;color:var(--ink);flex-shrink:0}
+.logo svg{width:3rem;height:3rem;color:var(--teal)}
+.logo span{font:normal 1.78rem/1 var(--serif);letter-spacing:-.045em}
+.logo small{display:block;font:400 .775rem/1.2 var(--sans);letter-spacing:.045em;margin-top:.35rem;color:var(--sub)}
+nav{gap:clamp(1.4rem,3.2vw,3.1rem)}
+nav a,.menu{font-size:.96rem;text-decoration:none;font-weight:500}
+.menu{display:none}
+.outline,.menu{border:1px solid var(--teal);color:var(--teal);border-radius:2rem;padding:.63rem 1.43rem}
+.outline:hover,.menu:hover{background:var(--teal);color:white}
+.hero{position:relative;display:flex;min-height:clamp(565px,46.5vw,690px);align-items:center;padding:4rem 0 4.3rem}
+body{overflow-x:clip}
+.lead{width:54%;z-index:1;position:relative}
+.illustration{width:62%;position:absolute;right:-7.2%;top:50%;transform:translateY(-50%);pointer-events:none}
+canvas{display:block;width:100%;height:auto}
+.eyebrow,.key{font:600 .8rem/1.35 var(--sans);letter-spacing:.145em;color:var(--teal);text-transform:uppercase}
+.eyebrow{gap:.77rem}
+.eyebrow:before{content:'';width:1.95rem;height:2px;background:#dc784d;display:inline-block}
+h1{font-size:clamp(4.8rem,7.45vw,7.05rem);line-height:.97;letter-spacing:-.061em;margin:1.72rem 0 1.65rem}
+h1 em{font-weight:400;color:var(--teal);letter-spacing:-.056em}
+.lead p{max-width:min(29.2rem,92%);color:var(--sub);font-size:clamp(1.1rem,1.32vw,1.23rem);line-height:1.59}
+.actions{margin-top:2.1rem;gap:1.7rem;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;gap:.7rem;border-radius:3rem;background:var(--teal);color:white;padding:1.04rem 1.55rem;font-size:1rem;line-height:1.3;text-decoration:none;font-weight:500;transition:background .18s}
+.btn:hover{background:#103e40;color:#fff}
+.btn svg{width:1.13rem;height:1.13rem}
+.plain{font-size:.965rem;color:var(--teal);text-decoration:underline;text-underline-offset:.34rem;text-decoration-color:#729794;font-weight:500;display:inline-block;line-height:1.6}
+.tint{background:var(--pale);border-block:1px solid #d9e5df}
+.space{padding:clamp(4.2rem,6.25vw,6.3rem) 0}
+h2{font-size:clamp(2.65rem,4.13vw,3.9rem);letter-spacing:-.05em;line-height:1.07;margin-top:1.1rem}
+.sectionhead{gap:1rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.intro{max-width:47rem;font-size:1.13rem;line-height:1.58;margin-top:1.2rem;color:var(--sub)}
+.interactive{display:grid;grid-template-columns:1.48fr 1fr;gap:clamp(2rem,4.7vw,4rem);margin:2.55rem 0 1.15rem;align-items:start}
+.map{width:100%;min-width:0}
+table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:4px}
+th{text-align:left;font-size:1rem;font-weight:500;line-height:1.2}
+th small{display:inline-block;font:400 .8rem/1.1 monospace;color:#527173;width:2.05rem}
+thead th:first-child{width:32%;font-size:.87rem;color:var(--sub)}
+thead th:not(:first-child){text-align:center;font-size:.9rem;padding:0 0 .4rem;color:var(--teal)}
+th b{font-weight:600}th .cap{display:block;font-size:clamp(.75rem,.88vw,.85rem);margin-top:.33rem;font-weight:400}
+td{padding:0}
+td button{display:grid;place-items:center;width:100%;height:2.75rem;border-radius:5px;background:#dbe9e3;transition:background .15s}
+td button:before{content:"";border:1.4px solid #60928b;width:.5rem;height:.5rem;border-radius:50%}
+td button:hover{background:#b5dad0}
+td button[aria-pressed=true]{background:var(--teal)}
+td button[aria-pressed=true]:before{border:2px solid white;width:.65rem;height:.65rem;background:white;box-shadow:0 0 0 4px #ffffff50}
+th.active,th.active small{color:var(--teal);font-weight:700}
+thead th.active .cap{font-weight:600}
+.result{background:#fff;border-top:3px solid var(--teal);padding:clamp(1.5rem,2.35vw,2.2rem);box-shadow:0 4px 18px #244e4608;display:flex;flex-direction:column;min-height:33.8rem}
+.key{letter-spacing:.085em;font-size:.8rem}
+.frame{margin:.8rem 0 .5rem;color:var(--sub);font-size:.95rem}
+.result h3{font-size:clamp(1.65rem,2.05vw,2.05rem);line-height:1.14;letter-spacing:-.028em}
+.result h4{margin:1.3rem 0 .28rem;font-size:.95rem;color:var(--teal)}
+.result .limit h4{color:var(--rust)}
+.result div p{font-size:1rem;color:var(--sub);line-height:1.45}
+.limit{padding-bottom:1.4rem}
+.pager{border-top:1px solid var(--line);margin-top:auto;padding-top:.97rem;justify-content:space-between;gap:1rem;color:var(--teal);font-size:.94rem}
+.pager span{font-size:.87rem;color:var(--sub)}
+.pager button:hover{text-decoration:underline}
+details{border-top:1px solid var(--line);padding-top:1.2rem;margin-top:2.2rem}#matrix .questions{margin-top:1.15rem;padding-top:0;border:0}#matrix .questions li::marker{color:var(--teal)}
+summary{cursor:pointer;color:var(--teal);font-weight:500}summary:hover{text-decoration:underline}
+.questions li{padding:.2rem}
+.columns,.contact,.papers{display:grid;grid-template-columns:1fr 1.2fr;gap:10%;align-items:start}
+.columns,.papers,.catalog{margin-top:2.9rem}
+.mainask h3,.person h3{font-size:clamp(1.95rem,2.7vw,2.68rem);line-height:1.13;letter-spacing:-.035em}
+.mainask h3{color:var(--teal)}
+.mainask p,.reason p,.papers p,.row p,.contact p{color:var(--sub);font-size:1.06rem;line-height:1.58}
+.mainask p{margin:1.2rem 0 1.65rem}
+.reason h4{font-size:1.12rem;margin-bottom:.38rem}
+.reason p+h4{margin-top:1.36rem;border-top:1px solid var(--line);padding-top:1.36rem}
+.catalog{border-bottom:1px solid var(--line)}
+.row{border-top:1px solid var(--line);display:grid;grid-template-columns:1.65fr .75fr 3.35fr;gap:3%;padding:1.55rem 0;align-items:baseline}
+.row h3{font-size:1.5rem;line-height:1.16;letter-spacing:-.025em}
+.row span{font-size:.83rem;color:var(--teal);text-transform:uppercase;letter-spacing:.065em;font-weight:600}
+.row p{font-size:1rem}
+.policy,.doi{font-size:.94rem;color:#425f60;max-width:58rem;margin-top:1.5rem}
+.papers{grid-template-columns:1fr 1fr;gap:7%;align-items:stretch}
+.papers article{border-top:1px solid var(--line);padding-top:1.45rem;display:flex;flex-direction:column}
+.papers h3{font-size:clamp(1.48rem,1.82vw,1.8rem);line-height:1.21;letter-spacing:-.02em;margin:.9rem 0}
+.papers h3 a{text-decoration:none}
+.papers h3 a:hover{text-decoration:underline}
+.papers p{margin-bottom:1.25rem}
+.by,.doi a,.row a{color:var(--teal)}
+.doi{margin-top:auto}
+.literature .policy{border-top:1px solid var(--line);margin-top:2.1rem;padding-top:1.5rem;max-width:none}
+#collaborate{background:#0c383b;color:#fff}
+.contact{grid-template-columns:1.45fr 1fr;align-items:center}
+.contact .eyebrow,.contact p,.contact small{color:#d5e6de}
+.contact p{margin-top:1.3rem}
+.person{border-left:1px solid #ffffff40;padding:1.4rem 0 1.4rem 15%}
+.person p{margin:.55rem 0 1.4rem}.person .btn{background:#e0f3e9;color:var(--ink)}.person .btn:hover{background:white}
+.person small{display:block;max-width:21rem;margin-top:1rem;font-size:.91rem}
+footer .container{justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:2.5rem 0;color:var(--sub);font-size:.89rem}
+footer .logo span{font-size:1.47rem}footer .logo svg{width:2.45rem}
+@media(max-width:1240px){.interactive{grid-template-columns:1.37fr 1fr;gap:2rem}th .cap{display:none}thead th:first-child{width:39%}.result{min-height:32rem}.actions{gap:1.3rem}}
+@media(max-width:1030px){.container{width:90%}.bar{min-height:86px}.logo span{font-size:1.55rem}.logo svg{width:2.55rem}nav{gap:1.2rem}nav a{font-size:.91rem}.hero{min-height:545px}.lead p{max-width:94%;font-size:1.08rem}.outline{padding:.55rem 1.1rem}.columns,.contact{gap:6%}.interactive{grid-template-columns:1.15fr 1fr;gap:1.4rem}th small{display:none}thead th:first-child{width:37%}th{font-size:.94rem}.btn{padding:.95rem 1.2rem}.actions .plain{font-size:.91rem}.person{padding-left:10%}.row{grid-template-columns:1.3fr .65fr 2.55fr}}
+@media(max-width:860px){
+ .bar{min-height:78px}.menu{display:block;font-size:.93rem;padding:.5rem 1.1rem}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ground);padding:.5rem 5% 1.3rem;box-shadow:0 15px 19px #19333515}
+ nav.open{display:block}nav a,nav .outline{display:block;padding:.9rem 0;border:0;border-radius:0;border-top:1px solid var(--line);font-size:1rem}.outline:hover{color:var(--teal);background:inherit}
+ h1{font-size:clamp(3.8rem,8.2vw,4.7rem)}
+ .hero{min-height:auto;padding:3.6rem 0}.lead{width:55%}.illustration{width:60%;right:-6%}.lead p{font-size:1.015rem}.actions{gap:1rem}.actions .btn{font-size:.95rem}.eyebrow{font-size:.745rem}
+ .interactive{grid-template-columns:1fr;gap:1.4rem}th{font-size:1rem}th small{display:inline-block}th .cap{display:block}thead th:first-child{width:34%}.result{min-height:0}
+ .columns,.papers,.contact{grid-template-columns:1fr;gap:2.25rem}.columns,.catalog,.papers{margin-top:2rem}
+ .row{grid-template-columns:1fr auto;gap:.65rem 1rem}.row p{grid-column:1/-1}.person{padding:2rem 0 0;border-left:0;border-top:1px solid #ffffff40}
+ footer .container{align-items:flex-start;flex-direction:column}.contact p,.mainask p,.reason p,.papers p,.row p{font-size:1rem}
+}
+@media(max-width:680px){
+ .container{width:89%}.hero{display:block;padding:3.1rem 0 0}.lead{width:100%}.lead p{max-width:32rem;line-height:1.52;font-size:1.045rem}
+ .illustration{position:relative;right:auto;top:auto;transform:none;width:min(103%,440px);margin:0 auto -1rem;left:-1.5%}
+ h1{font-size:clamp(3.65rem,14.05vw,5.7rem);margin:1.2rem 0 1.25rem}
+ .actions{margin-top:1.6rem;gap:1.1rem 1.2rem}.actions .plain{font-size:.93rem}
+ .space{padding:3.45rem 0}.eyebrow{letter-spacing:.115em}.eyebrow:before{width:1.55rem}
+ h2{font-size:clamp(2.35rem,8.3vw,3rem)}.intro{font-size:1rem}.interactive{margin-top:1.55rem}
+ th .cap,th small{display:none}th{font-size:.91rem}thead th:first-child{width:36%}td button{height:2.22rem}
+ table{border-spacing:3px}.result{padding:1.25rem}.key{font-size:.76rem}.pager button{min-height:2rem}
+ .row h3{font-size:1.38rem}.row span{font-size:.78rem}
+ .sectionhead{gap:.7rem}.mainask h3{font-size:1.95rem}.logo span{font-size:1.45rem}
+ .menu{padding:.42rem 1rem}.logo{gap:.5rem}.logo small{font-size:.75rem}.logo svg{width:2.3rem}.bar{min-height:73px}
+}
+@media(max-width:410px){.actions{gap:1rem .95rem}.actions .btn{font-size:.89rem;padding:.92rem 1rem;gap:.5rem}.actions .plain{font-size:.86rem}th{font-size:.86rem}}
+@media(max-width:370px){.actions .btn svg{display:none}.logo span{font-size:1.3rem}.menu{font-size:.86rem;padding:.42rem .84rem}.eyebrow{letter-spacing:.08em}.actions{gap:.9rem}.pager{gap:.4rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@page{size:auto;margin:.7in}
+@media print{
+ .hero,#matrix,#data,.literature,footer,nav,.menu,.skip,.btn,.plain,.contact .eyebrow{display:none!important}
+ body{font:11pt/1.38 Arial,sans-serif;background:white;color:#142e32}
+ .bar{min-height:50pt}.container{width:100%}.space{padding:16pt 0 0}.columns,.contact{display:block;margin-top:12pt}
+ h2{font-size:24pt;margin-top:7pt}.mainask h3,.person h3{font-size:16pt}
+ .mainask p,.reason p,.contact p,.person small,.person p{font-size:10.5pt;margin:5pt 0;line-height:1.38;color:#142e32}
+ .reason h4,.reason p+h4{margin:10pt 0 3pt;font-size:11pt;padding:0;border:0}
+ #collaborate{color:#142e32;background:none}#collaborate h2{font-size:16pt;margin:0}.person{padding:10pt 0 0;border:none}.person p{margin:2pt 0}
+ .person .btn{display:inline!important;background:none;padding:0;font-size:11pt}.person svg{display:none}.person small{max-width:none}
+}
+
+.lead p{text-wrap:pretty}.method p{max-width:49rem;line-height:1.6;margin-top:1rem;color:var(--sub)}
+.method a{color:var(--teal)}
+@media(max-width:680px){.illustration{left:0;width:min(100%,440px)}}
+@media(min-width:681px) and (max-width:860px){.lead p{max-width:90%}}
+@media(max-width:1029px){.map th{overflow-wrap:anywhere}}
+@media print{.contact h2{display:none}.person .btn{padding:0}.person{padding-top:7pt}.mainask p,.reason p,.contact p,.person small,.person p{line-height:1.32}}
+
+nav{gap:clamp(1rem,2.4vw,2.25rem)}
+nav a{white-space:nowrap}
+.interactive{grid-template-columns:minmax(0,1.67fr) minmax(305px,1fr);gap:clamp(1.4rem,3vw,3.25rem);margin-top:1.65rem}
+.map table{border-spacing:4px 5px}
+.map thead th:first-child{width:23%}
+.map th{font-size:.95rem;overflow-wrap:anywhere}
+.map th small{display:block;font-size:.8rem;margin-bottom:.15rem}
+.map thead th:not(:first-child){font-size:.89rem}
+.map td button{font-size:.875rem;height:4.05rem;line-height:1.17;padding:.24rem;text-wrap:balance;overflow-wrap:anywhere}
+.map td button:before,.map td button[aria-pressed=true]:before{display:none}
+.map td button[aria-pressed=true]{color:#fff}
+.result{position:sticky;top:1.1rem;min-height:0}
+.result .limit{padding:0}
+.result h4{margin-top:1rem}
+#crosslinks a{color:var(--teal);display:inline-block;margin:0 .8rem .2rem 0;font-size:.94rem}
+.result .perma{margin:1.1rem 0 1.3rem}
+.perma,.toolset,.mailbuttons{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.perma{gap:1rem;justify-content:space-between}
+#questions-list{margin-top:2.3rem}
+#questions-list>summary{font:normal 1.65rem/1.25 var(--serif);letter-spacing:-.02em}
+#questions-list h3,.methodhead{font-size:1.7rem;letter-spacing:-.02em;line-height:1.25}
+#questions-list h3{margin:1.9rem 0 .65rem}
+.entry{display:grid;grid-template-columns:1fr 2.3fr;gap:1.3rem;border-top:1px solid var(--line);padding:1rem 0}
+.entry a{font-weight:600;color:var(--teal)}
+.entry p{color:var(--sub);margin-top:.38rem}
+.filterbar{display:flex;gap:1.3rem;align-items:center;flex-wrap:wrap;margin:1.5rem 0 .7rem}
+.filterbar input,.requestbox select{font:inherit;padding:.78rem 1rem;border:1px solid #72908e;background:#fff;color:var(--ink);border-radius:5px;max-width:100%}
+.filterbar input{width:min(100%,26rem)}.filterbar output{color:var(--sub)}
+#methods{border-block:1px solid var(--line)}
+.methodgrid{display:grid;grid-template-columns:1fr 1fr;column-gap:7%;margin:2.4rem 0 1.8rem;list-style:none;padding:0}
+.methodgrid li{border-top:1px solid var(--line);padding:1.35rem 0 1.6rem}
+.methodgrid li p,.layers p,.notes p,.requestbox p{color:var(--sub);margin-top:.48rem}
+.methodhead{color:var(--teal);display:flex;align-items:center;gap:1rem}
+.methodhead span{font:500 .94rem/1.1 var(--sans);color:var(--rust)}
+.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:2.3rem;background:#eaf2ed;padding:2.05rem 2.3rem;border-top:3px solid var(--teal);margin:2.5rem 0 .4rem}
+.layers h3{font-size:1.68rem;color:var(--teal)}
+.notes{max-width:52rem}
+.notes h3{font-size:1.95rem;letter-spacing:-.03em;margin-bottom:.65rem}
+.inventory{margin:2rem 0 0;border-bottom:1px solid #a9c5bd}
+.dataset{padding:0;margin:0;border-color:#b0c8c1;scroll-margin-top:1.2rem}
+.dataset[open]{background:#ffffff97}
+.dataset summary{display:grid;grid-template-columns:3rem 1.45fr .67fr 2.5fr 1.55rem;gap:1rem;align-items:baseline;padding:1.3rem .75rem;list-style:none}
+.dataset summary::-webkit-details-marker{display:none}
+.dataset summary:after{content:'+';font-size:1.55rem;line-height:1;text-align:center;color:var(--teal)}
+.dataset[open] summary:after{content:'−'}
+.dataset summary strong{font:normal 1.42rem/1.18 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.dataset summary:hover strong{text-decoration:underline;text-underline-offset:.16em}
+.dataset .code{font:500 .92rem/1.2 monospace}
+.dataset .state{font-size:.875rem;font-weight:600}
+.dataset .info{font-weight:400;color:var(--sub);line-height:1.48}
+.dataset .further{margin:0 3.2rem 0 4.75rem;padding:.2rem 0 1.5rem;display:grid;grid-template-columns:1fr 1.1fr;column-gap:5%;row-gap:1rem}
+.further h4{font-size:.95rem;color:var(--teal)}
+.further p{margin-top:.35rem;color:var(--sub)}
+.further .plain{justify-self:start}
+.dataset:target{border-top:2px solid var(--teal)}
+.inventorytools{display:flex;flex-wrap:wrap;gap:.6rem 1.3rem;align-items:center;margin-top:1.5rem}
+.inventorytools button,.inventorytools a{font-size:.95rem;color:var(--teal)}
+.inventorytools button{border-bottom:2px solid transparent;padding:.55rem 0}
+.inventorytools button[aria-pressed=true]{border-color:var(--rust);color:var(--ink);font-weight:600}
+#access{background:#0c383b;color:white}
+#access .contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:7%;align-items:start}
+#access .intro{color:#d5e6de}
+#access ol{padding-left:1.3rem;margin:1.5rem 0 0}
+#access li{padding:0 0 1rem .5rem;color:#d5e6de}
+#access li b{color:white}
+#access .requestbox{background:var(--ground);color:var(--ink);padding:clamp(1.3rem,3vw,2.7rem);border-top:4px solid #e68052}
+#access .requestbox p{font-size:.99rem;color:var(--sub);margin-top:.6rem}
+.requestbox h3{font-size:2rem;letter-spacing:-.035em;line-height:1.2}
+.requestbox label,fieldset legend{font-size:.96rem;font-weight:600}
+.requestbox select{width:100%;appearance:none;padding-right:2.3rem;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M2 3l6 6 6-6' stroke='%23075d5b' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right .9rem center}
+.requestbox fieldset{border:0;margin:1.4rem 0 1rem;padding:0;min-width:0}
+.requestbox legend{padding:0;margin-bottom:.6rem}
+.dataset-pick{display:grid;grid-template-columns:1fr 1fr;gap:.28rem 1rem}
+.dataset-pick label{display:flex;gap:.5rem;align-items:start;cursor:pointer;font-size:.89rem;font-weight:400;line-height:1.3;padding:.33rem 0}
+.dataset-pick input{width:1rem;height:1rem;margin:0;flex:none;accent-color:var(--teal)}
+.requestbox summary{font-size:.96rem}
+.requestbox details{margin-top:1rem;padding-top:1rem}
+.requestbox pre{font:inherit;font-size:.93rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.mailbuttons{margin-top:1.4rem;gap:1.1rem}
+#collaborate{border-top:1px solid #3a6164}
+#collaborate .space{padding-block:3.15rem}
+#collaborate h2{font-size:2.6rem}
+#copy-status{font-size:.92rem;color:var(--teal);display:block}
+#copy-status:not(:empty){margin-top:.85rem}
+[hidden]{display:none!important}
+@media(max-width:1160px){.interactive{grid-template-columns:minmax(0,1.4fr) minmax(305px,1fr)}.map th{font-size:.87rem}.map td button{padding:.15rem;font-size:.82rem}.map thead th:first-child{width:21%}.dataset summary{grid-template-columns:2.2rem 1.4fr .75fr 2fr 1.3rem}.dataset .further{margin-left:4rem}}
+@media(max-width:1000px){.interactive{grid-template-columns:1fr}.map td button{font-size:.9rem;height:3.7rem}.result{position:static}.map .cap{display:block}.layers{gap:1.5rem;padding:1.5rem}.dataset-pick{grid-template-columns:1fr}}
+@media(max-width:860px){#access .contact{grid-template-columns:1fr;gap:1.6rem}.dataset-pick{grid-template-columns:1fr 1fr}.dataset summary{grid-template-columns:2rem 1fr auto 1.2rem;gap:.75rem}.dataset .info{grid-column:2/4;grid-row:2}.dataset summary:after{grid-column:4;grid-row:1}.dataset .further{margin:0 2.7rem 0 3.5rem;grid-template-columns:1fr}.layers{grid-template-columns:1fr}.map .cap{display:none}}
+@media(max-width:710px){.map td button{font-size:.85rem}.methodgrid,.entry{grid-template-columns:1fr}.entry{gap:.5rem}.map table{border-spacing:3px}.map td button{height:2.6rem}.map td button .full-label{display:none}.map td button:before,.map td button[aria-pressed=true]:before{content:attr(data-code);display:block;border:0;background:none;box-shadow:none;width:auto;height:auto;font-size:.79rem}.map thead th:first-child{width:36%}.map th small{display:none}.dataset summary{padding:1rem .2rem;grid-template-columns:1.6rem 1fr 1.1rem;gap:.5rem .75rem}.dataset summary strong{font-size:1.34rem}.dataset .state{grid-row:2;grid-column:2}.dataset .info{grid-column:1/4;grid-row:3}.dataset summary:after{grid-column:3}.dataset .further{margin:0 .25rem}.dataset-pick{grid-template-columns:1fr}.filterbar{gap:.7rem}.perma{gap:.65rem}.methodgrid li{padding-block:1.2rem}.result{padding:1.2rem}}
+@media(max-height:750px){.result{position:static}}
+@media print{#access,#methods,#questions-list,.inventorytools{display:none!important}}
+
+/* Research programs */
+.program-nav,.program-actions,.cluster-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}
+.program-nav{margin:1.65rem 0 .8rem}
+.program-nav a,.related a,.prog-path a,.progress a,.research-guard a{color:var(--teal)}
+.program-nav a{line-height:1.35;padding:.65rem 0;font-weight:600}
+.program{border-top:1px solid #97b2ab;padding:clamp(2.25rem,4vw,4rem) 0;margin-top:1.35rem}
+.program+.program{margin-top:0}
+.prog-head{display:flex;align-items:center;gap:clamp(1rem,2vw,1.85rem);margin-bottom:2rem}
+.folio{font:normal clamp(3.5rem,6.2vw,5.8rem)/.96 var(--serif);color:var(--teal);letter-spacing:-.055em;font-variant-numeric:lining-nums}
+.phase{color:var(--rust);font-size:.78rem;line-height:1.4;font-weight:650;letter-spacing:.1em;text-transform:uppercase}
+.prog-head h3{font:normal clamp(2rem,3.2vw,3.15rem)/1.1 var(--serif);letter-spacing:-.038em;margin-top:.35rem}
+.program-body{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0,1.25fr);gap:clamp(2rem,6vw,6rem)}
+.program-ask{color:var(--sub);font-size:1.04rem}
+.program-ask .ask{font:normal clamp(1.65rem,2.3vw,2.4rem)/1.18 var(--serif);letter-spacing:-.025em;color:var(--teal);margin:0 0 1rem;text-wrap:pretty}
+.program-actions{flex-direction:column;align-items:flex-start;margin-top:1.55rem;gap:.95rem}
+.program-body .reason p{font-size:1.01rem}
+.program .reason .related{font-size:.93rem;margin-top:1.1rem}
+.prog-path{padding:.85rem 1.4rem;background:var(--pale);border:0;border-left:3px solid var(--teal);margin-top:1.9rem}
+.prog-path summary{padding:.28rem 0;font-weight:600}
+.prog-path ol{padding:0;margin:1rem 0 .4rem;list-style:none}
+.prog-path li{display:grid;grid-template-columns:minmax(9.5rem,.35fr) 1fr;gap:1rem;align-items:baseline;padding:.7rem 0;border-top:1px solid var(--line)}
+.prog-path li>b{font-weight:600;color:var(--sub);font-size:.95rem}
+.prog-path a{padding:.35rem 0;display:inline-block;line-height:1.35}
+.progress{border-block:1px solid #97b2ab;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:5%;padding:2rem 0}
+.progress h3{font-size:2rem;line-height:1.1;letter-spacing:-.035em}
+.milestones p{display:grid;grid-template-columns:7.75rem minmax(0,1fr);gap:.9rem;color:var(--sub)}
+.milestones p+p{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}
+time{color:var(--teal);font-size:.94rem;font-variant-numeric:tabular-nums;font-weight:600}
+.research-guard{font-size:.96rem;color:var(--sub);margin-top:1.3rem}
+#research a:not(.btn):hover,.program-nav a:hover{color:var(--rust)}
+/* Reading, interaction and focus */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0;margin:-1px;border:0}
+:focus-visible{outline:3px solid #93401d;outline-offset:3px}
+#access :focus-visible,#collaborate :focus-visible{outline-color:#ffd49e}
+#access .requestbox :focus-visible{outline-color:#93401d}
+#access .contact>div:first-child a:hover,#collaborate a:not(.btn):hover{color:#ffd49e}
+main :where(p,li,h2,h3,h4,a,span),footer a{overflow-wrap:anywhere}
+:where(.map,.program,.dataset,.entry,.result,#progress,.requestbox){scroll-margin-top:.6rem}
+.map td button{min-height:4.05rem;height:auto;padding:.5rem .25rem;border:1px solid transparent}
+.map td button[aria-pressed=true]{font-weight:700;border-color:var(--ink);box-shadow:inset 0 -4px #ed9c70}
+.map td button:focus-visible{outline-offset:0;outline-color:#994423}
+.map td button[aria-pressed=true]:focus-visible{outline-color:#93401d;outline-offset:2px}
+.map .cap{overflow-wrap:normal;hyphens:auto}
+.map th small{color:#3e5d60}
+.grid-guide{font-size:.92rem;color:var(--sub);line-height:1.5;margin:.8rem 0 0}
+.grid-guide a{color:var(--teal)}
+.map,.result,.columns>*,.contact>*,.prog-head>*,.program-body>*,.dataset summary>*,.dataset-pick>*,.entry>*,.requestbox,.mailbuttons,.layers>*,.filterbar>*{min-width:0}
+.result .perma{margin:1rem 0 .8rem;justify-content:flex-start;gap:.45rem 1.1rem}
+.result .perma a,.result .perma button,#reset-request,#reset-find,#print,#copy-request{padding:.3rem 0}
+.pager button,.inventorytools button,.dataset-pick label{min-height:2.75rem}
+.pager{flex-wrap:wrap;padding-top:.5rem;gap:.5rem}
+#question:focus{outline:none;text-decoration:underline;text-decoration-color:#ba6944;text-underline-offset:.16em;text-decoration-thickness:1px}
+#inventory-status{display:block;font-size:.93rem;color:var(--sub);margin:.6rem 0 .9rem}
+.inventory{margin-top:.65rem}
+.further h3{font:600 .97rem/1.4 var(--sans);color:var(--teal)}
+.further a{display:inline-block;padding:.2rem .18rem}
+.requestbox .caution{border-left:3px solid var(--rust);padding:.15rem 0 .15rem .85rem}
+#access .requestbox h3+.caution{margin:1rem 0}
+.requestbox :where(select,input){max-width:100%}
+.dataset-pick label{align-items:center;padding:.4rem 0}
+#prepare,.btn{max-width:100%;text-align:center;overflow-wrap:anywhere}
+:where(.entry,.program,.dataset,.methodgrid li):target{outline:2px solid #578780;outline-offset:4px}
+#detail:target{outline:0}
+@media(max-width:1240px){
+ .bar{gap:.65rem}.bar nav{gap:1.1rem}
+ .map th .cap{display:none}
+}
+@media(max-width:1030px){
+ .logo{flex-shrink:1;min-width:0}.bar nav{gap:.88rem}
+ .map th small{width:auto;min-width:0}
+ .prog-path li{grid-template-columns:10rem minmax(0,1fr)}
+}
+@media(max-width:950px){
+ .bar{min-height:80px}.menu{display:block;min-height:44px}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ground);padding:.5rem 5% 1.3rem;box-shadow:0 15px 19px #19333515}
+ nav.open{display:block}nav a,nav .outline{display:block;padding:.9rem 0;border:0;border-radius:0;border-top:1px solid var(--line);font-size:1rem;white-space:normal}
+ nav.open a:hover{color:var(--teal);background:transparent}
+ .prog-head{align-items:start}
+}
+@media(max-width:860px){
+ .program-body,.progress{grid-template-columns:1fr;gap:1.6rem}
+ .program-actions{flex-direction:row;align-items:center}
+ .program .reason{border-top:1px solid var(--line);padding-top:1.4rem}
+ .program-nav{gap:.25rem 1.25rem}
+ .map .cap{display:none}
+ .layers,.methodgrid{grid-template-columns:minmax(0,1fr)}
+ .methodgrid{column-gap:0}
+}
+@media(max-width:710px){
+ .map td button{min-height:2.85rem;height:auto;padding:.15rem .03rem}
+ .map td button:before,.map td button[aria-pressed=true]:before{font-weight:600;white-space:nowrap;font-size:clamp(.71rem,2.8vw,.86rem)}
+ .map th{hyphens:auto;overflow-wrap:anywhere}
+ .map th small{display:block;font-size:.72rem}
+ .map thead th:first-child{width:33%}
+ .map thead th:not(:first-child){font-size:.82rem}
+ .program-nav{display:grid;grid-template-columns:1fr;margin:1.2rem 0}
+ .program-nav a{padding:.48rem 0}
+ .prog-head{margin-bottom:1.45rem;display:block}
+ .folio{display:none}.program .phase:before{content:attr(data-number) " / "}
+ .prog-path{padding:.85rem .98rem}.prog-path li{grid-template-columns:1fr;gap:.15rem}
+ .prog-path .cluster-nav{gap:.28rem 1rem}
+ .program-actions{align-items:start;flex-direction:column}
+ .program-ask,.program-body .reason p{font-size:1rem}
+ .milestones p{grid-template-columns:minmax(0,1fr);gap:.3rem}
+ .dataset summary{grid-template-columns:1.6rem minmax(0,1fr) 1.1rem}
+ .dataset .further{grid-template-columns:minmax(0,1fr)}
+ .dataset .further a{padding-block:.4rem}
+ .entry,.interactive,.papers,.contact,.methodgrid{grid-template-columns:minmax(0,1fr)}
+ .inventorytools{gap:.4rem 1.1rem}
+ .filterbar input{order:0;flex:1 0 100%}
+ .mailbuttons{gap:.65rem 1rem}
+ .result h3{font-size:1.55rem}
+ .layers{padding:1.4rem}
+ .logo span{overflow-wrap:normal}.logo small{letter-spacing:.01em}
+}
+@media(max-width:420px){
+ h1{font-size:clamp(2.92rem,13vw,3.48rem)}
+ .lead p{font-size:1rem}
+ .container{width:90%}.logo svg{width:2rem;height:2rem;flex:none}
+ .map th{font-size:.82rem}.map thead th:first-child{width:34%}
+ .map table{border-spacing:2px 4px}
+ .map td button:before,.map td button[aria-pressed=true]:before{font-size:.7rem}
+ .btn{padding:.92rem 1rem;font-size:.93rem}.menu{padding:.42rem .78rem}
+ #access .requestbox{padding:1.18rem 1rem}
+ .result{padding:1rem}.person .btn{flex-wrap:wrap}
+ .actions{align-items:flex-start;flex-direction:column}
+ .perma{font-size:.9rem}
+}
+@media(forced-colors:active){.map td button[aria-pressed=true],.inventorytools button[aria-pressed=true]{outline:3px double ButtonText;text-decoration:underline}}
+@media print {
+ .program-nav,.program-actions,.prog-path,.grid-guide,#progress,.research-guard,#print,.related,#collaborate .contact>div:first-child{display:none!important}
+ .program{padding:12pt 0 0;margin-top:15pt;border-top:1px solid #777}
+ .program-body,.prog-head{display:block}.program .folio{display:none}
+ .program .phase:before{content:attr(data-number) " / "}
+ .prog-head{margin-bottom:10pt}.prog-head h3{font-size:21pt}.program .phase{font-size:9pt;color:#263b38}
+ .program-ask .ask{font-size:15pt;color:#173f42;margin-bottom:7pt}
+ .program-ask p,.program .reason p,#research .intro{font:normal 10.5pt/1.4 Arial,sans-serif;color:#173539}
+ #research h2{font-size:22pt}#research .intro{margin-top:6pt}
+ .program .reason{border:0;padding:0}.program .reason h4{margin:12pt 0 4pt;break-after:avoid}
+ .program+.program{break-before:page;margin-top:0}.program :is(h3,h4,p){break-inside:avoid}
+ #collaborate .space{padding:12pt 0 0}#collaborate .person p{margin:4pt 0}
+ #collaborate .person .btn{background:transparent;color:#173f42;padding:0}
+ .logo{color:#173539}
+}
+
+/* Compact view displays one dimension at a time. */
+#small-matrix{display:none}
+#home .grid-guide a{padding:.25rem 0;display:inline-block}
+#grid:focus{outline:none}
+#grid td button{line-height:1.3}
+#questions-list .entry h4{font:600 1.04rem/1.4 var(--sans)}
+#questions-list .entry:target{background:#fff}
+#questions-list .entry p a{display:inline-block;padding:.18rem .05rem}
+.catalog-note{margin:1.6rem 0 1.15rem;max-width:56rem;color:var(--sub);padding:1rem 1.3rem;border-left:3px solid var(--teal);background:#ffffff96}
+.catalog-note strong{color:var(--ink)}
+#access .intro strong{color:white}
+#access .pathways{list-style:none;padding:0;margin-top:1.45rem}
+#access .pathways li{padding:1rem 0;border-top:1px solid #73928f}
+#access .pathways b{display:block;margin-bottom:.28rem}
+#access .pathways a{color:white}
+#access h2,#access p,#access a,#collaborate a{overflow-wrap:anywhere}
+#access .caution strong{color:#79391e}
+#access .contact .requestbox small{color:var(--sub)}
+#access .requestbox .plain:hover{color:#8b4222}
+#access .contact>div:first-child .intro{font-size:1.04rem}
+@media(max-width:710px){
+ #grid,.wide-guide{display:none}
+ #small-matrix{display:block;width:100%;min-width:0}
+ #small-matrix label{display:block;font-size:.96rem;font-weight:600;margin-bottom:.45rem}
+ #dimension{display:block;width:100%;min-height:3.1rem;padding:.7rem .75rem;border:1px solid #547673;background:white;color:var(--ink);font:500 1rem/1.35 var(--sans);border-radius:.32rem;text-overflow:ellipsis}
+ #mobile-options{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:.85rem 0 0}
+ #mobile-options button{display:grid;grid-template-columns:2.25rem minmax(0,1fr) 1.5rem;align-items:center;gap:.85rem;min-height:60px;width:100%;padding:.63rem .8rem;background:#dfebe6;color:var(--ink);border:1px solid #a5c2ba;border-radius:6px;text-align:left;font:400 1rem/1.25 var(--sans)}
+ #mobile-options button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+ .axis-badge{font-size:1rem;text-align:center;font-variant-numeric:tabular-nums}
+ .tile-sub{display:block;font-size:.85rem;margin-bottom:.18rem;color:#36595b}
+ #mobile-options button[aria-pressed=true] .tile-sub{color:#e8f5ed}
+ #mobile-options button>span:last-child{text-align:center;font-size:1.15rem}
+ #mobile-options button:focus-visible{outline:3px solid #963f1d;outline-offset:2px}
+ #small-matrix .grid-guide{font-size:.94rem;margin-top:.7rem}
+ .prog-path{margin-top:1.2rem}
+ #matrix .map{min-width:0}
+ .grid-guide a,.inventorytools button{min-height:2.75rem;align-content:center}
+ .sectionhead .plain{line-height:1.5}
+}
+@media(forced-colors:active){#mobile-options button[aria-pressed=true]{border:3px double ButtonText}}
+@media print{#small-matrix,.grid-guide,#matrix,#access{display:none!important}}
+
+#access .requestbox label{overflow-wrap:anywhere}
+#access .requestbox .mailbuttons{column-gap:1.2rem}
+#access .requestbox .builder .plain{margin-top:.4rem}
+#access .requestbox .btn:hover{color:white}
+.prog-path a{margin:.1rem 0}
+@media screen and (max-width:710px){
+ .bar{min-height:74px}.layers,.dataset-pick,.program-nav{grid-template-columns:minmax(0,1fr)}
+ .prog-head h3{font-size:clamp(1.85rem,7vw,2.35rem)}.program .phase{line-height:1.6}
+ .program-actions .plain,.filterbar button,#reset-request,#copy-request{min-height:44px;display:inline-flex;align-items:center}
+ #matrix .map,#matrix .interactive,#matrix .result{max-width:100%;min-width:0}
+ #questions-list .entry{padding-left:.1rem;padding-right:.1rem}
+ .map #mobile-options b{font-weight:620}
+ #questions-list .entry a,.further a{padding-block:.45rem}
+ #access .requestbox select{font-size:1rem}
+ #collaborate .person .btn{gap:.45rem}
+}
+@media screen and (min-width:711px) and (max-width:1240px){.map .cap{display:none}}
+
+</style>
+<noscript><style>
+.menu,.illustration,.interactive,#print,.inventorytools,.builder,#copy-request,#reset-request,.filterbar,[data-pick],#inventory-status,.grid-guide{display:none!important}
+#site-nav{display:flex!important;position:static;flex-wrap:wrap;gap:.4rem 1.05rem;box-shadow:none;width:100%;padding:0 0 .6rem;background:none}
+#site-nav a,#site-nav a.outline{padding:.65rem 0;display:inline-block;color:var(--teal);border:0;background:transparent;white-space:normal;text-decoration:underline}
+header .bar{flex-wrap:wrap;padding-top:1.25rem;gap:.45rem}
+.lead{width:100%}.intro,.lead p{max-width:48rem}.hero{min-height:auto}
+@media print{#site-nav{display:none!important}}
+</style></noscript>
+</head>
+<body id="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="mark" fill="none" stroke="currentColor" stroke-width="1.65">
+<ellipse cx="26" cy="26" rx="14" ry="24"/><ellipse cx="26" cy="26" rx="14" ry="24" transform="rotate(36 26 26)"/>
+<ellipse cx="26" cy="26" rx="14" ry="24" transform="rotate(72 26 26)"/><ellipse cx="26" cy="26" rx="14" ry="24" transform="rotate(108 26 26)"/><ellipse cx="26" cy="26" rx="14" ry="24" transform="rotate(144 26 26)"/><circle cx="26" cy="26" r="6.7" fill="#da724c" stroke="none"/>
+</g>
+<g id="gridicon" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="7" height="7" rx="1"/><rect x="13" y="2" width="7" height="7" rx="1"/><rect x="2" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></g>
+<g id="letter" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 5l10 8L22 5"/></g>
+</defs></svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="container bar">
+<a href="#home" class="logo" aria-label="Evolve Oncology home"><svg aria-hidden="true" viewBox="0 0 52 52"><use href="#mark"/></svg><span>Evolve Oncology<small>A Datura Labs company</small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav id="site-nav" aria-label="Primary">
+<a href="#matrix">Matrix</a><a href="#methods">Methods</a><a href="#research">Research programs</a><a href="#data">Datasets</a><a href="#access" class="outline">Discuss access</a>
+</nav>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="container hero" aria-label="Introduction">
+<div class="lead">
+<div class="eyebrow">Systems oncology research</div>
+<h1>What survives <br><em>treatment?</em></h1>
+<p>We study how small-cell lung cancer changes over time in one person. Our 50 research questions connect tumor biology, imaging and the daily experience of treatment.</p>
+<div class="actions">
+<a class="btn" href="#matrix"><svg viewBox="0 0 22 22" aria-hidden="true"><use href="#gridicon"/></svg>Explore the matrix</a>
+<a class="plain" href="#research">Explore research programs</a>
+</div>
+</div>
+<div class="illustration" aria-hidden="true"><canvas id="art" width="805" height="700"></canvas></div>
+</section>
+<section id="matrix" class="tint">
+<div class="container space">
+<div class="eyebrow">Research framework</div>
+<div class="sectionhead"><h2>The systems oncology matrix</h2><a id="export" class="plain" href="matrix.csv" download>Download all 50 clusters (CSV)</a></div>
+<p class="intro">Ten dimensions meet five guiding questions. Select a cluster to examine the evidence it would need, an alternative explanation and what could change our view. The matrix describes open research questions. It does not report individual results.</p>
+<details class="questions"><summary>The five guiding questions</summary><ol id="guiding"><li>What survives treatment?</li><li>Why does it survive?</li><li>How could we detect it earlier?</li><li>What might make it vulnerable next?</li><li>How can we preserve a person’s capacity to benefit?</li></ol></details>
+<p class="grid-guide"><a href="#questions-list">Browse or search all 50 questions</a><span class="wide-guide"> · Use arrow keys to explore the matrix. Tab moves to links for the selected question.</span></p>
+<noscript><p class="policy">All 50 questions are listed below. Use your browser’s Find command to search. You can expand each catalog entry and email a research inquiry without scripts.</p></noscript>
+<div class="interactive">
+<div class="map">
+<div id="small-matrix">
+<label for="dimension">Choose a research dimension</label>
+<select id="dimension" aria-controls="mobile-options" aria-describedby="small-guide"></select>
+<div id="mobile-options" role="group" aria-label="Questions for this dimension"></div>
+<p class="grid-guide" id="small-guide">Choose a topic to read its evidence and limitations. Use ↑ and ↓ for questions, ← and → for dimensions.</p>
+</div>
+<table id="grid" aria-label="Research dimensions by question. Select a cell to explore it."></table>
+</div>
+<article class="result" id="detail" aria-labelledby="question"><span id="selection-status" role="status" class="sr-only" aria-atomic="true"></span>
+<div class="key" id="tag"></div>
+<p class="frame" id="frame"></p><h3 id="question" tabindex="-1"></h3>
+<div class="measure"><h4>Evidence to look for</h4><p id="measure"></p></div>
+<div class="limit"><h4>What could mislead us</h4><p id="limit"></p></div>
+<div><h4>What could change our view</h4><p id="recheck"></p></div><div><h4>Relevant sources</h4><div id="crosslinks"></div></div><div class="perma"><a id="permalink" class="plain" href="#D6-Q3">Cluster link</a><a id="request-topic" class="plain" href="#access">Discuss access</a><button type="button" id="return-grid" class="plain">Back to matrix</button></div><div class="pager"><button type="button" id="prev" aria-label="Previous investigation">Previous</button><span id="index"></span><button type="button" id="next" aria-label="Next investigation">Next</button></div>
+</article>
+</div>
+<details id="questions-list" open><summary>Browse all 50 investigations as a list</summary><div class="filterbar"><label for="find">Search the matrix</label><input type="search" id="find" placeholder="Topic, method, cluster or dataset ID"><button type="button" class="plain" id="reset-find">Clear search</button><output aria-live="polite" id="matches" for="find">50 of 50</output></div><div class="group"><h3>D1 · Genetics</h3><article class="entry" id="D1-Q1"><div><a href="#D1-Q1">D1-Q1 · Persistent DNA</a></div><div><h4>Which genetic lineages remain detectable across treatment intervals?</h4><p>Compare variant patterns in serial specimens with documented tumor content.</p><p><b>Alternative or limitation</b> · A low tumor fraction can make a lineage appear to disappear.</p><p><b>What could change our view</b> · A signal reappears across comparable samples after accounting for coverage and tumor content.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-CF">CF</a> · <a href="#source-TX">TX</a></p></div></article><article class="entry" id="D1-Q2"><div><a href="#D1-Q2">D1-Q2 · TP53 &amp; RB1</a></div><div><h4>How could changes in TP53 or RB1 function help explain persistence?</h4><p>Compare variant coverage, copy number, expression and protein evidence from comparable tissue.</p><p><b>Alternative or limitation</b> · An unreported alteration and preserved protein function are different claims.</p><p><b>What could change our view</b> · Independent evidence at DNA and protein levels changes the assessment of pathway function.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-TR">TR</a> · <a href="#source-PA">PA</a></p></div></article><article class="entry" id="D1-Q3"><div><a href="#D1-Q3">D1-Q3 · Blood signal</a></div><div><h4>Which variants could serve as reliable markers of a returning lineage?</h4><p>Compare repeated measurements with assay detection limits and a normal reference.</p><p><b>Alternative or limitation</b> · A variant in blood-forming cells could be mistaken for a tumor signal.</p><p><b>What could change our view</b> · A repeat signal agrees with an independent tumor measurement above the assay’s detection limit.</p><p>Relevant sources · <a href="#source-CF">CF</a> · <a href="#source-TD">TD</a> · <a href="#source-LB">LB</a></p></div></article><article class="entry" id="D1-Q4"><div><a href="#D1-Q4">D1-Q4 · Trial markers</a></div><div><h4>Which molecular markers could justify reviewing a trial’s eligibility criteria?</h4><p>Compare the assay, specimen and alteration class with the exact protocol language and supporting evidence.</p><p><b>Alternative or limitation</b> · A biological hypothesis does not establish eligibility or predict benefit.</p><p><b>What could change our view</b> · An active protocol specifies a matching assay and independent biological evidence supports the marker.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-TR">TR</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D1-Q5"><div><a href="#D1-Q5">D1-Q5 · Tissue reserve</a></div><div><h4>Could existing molecular data answer the question while preserving tissue for care?</h4><p>Review assay coverage, quality and remaining material with pathology.</p><p><b>Alternative or limitation</b> · Reanalysis cannot recover a region the original assay never measured.</p><p><b>What could change our view</b> · Pathology confirms the question can be answered from an existing result without using more material.</p><p>Relevant sources · <a href="#source-PA">PA</a> · <a href="#source-TD">TD</a> · <a href="#source-TR">TR</a></p></div></article></div><div class="group"><h3>D2 · Epigenetics &amp; development</h3><article class="entry" id="D2-Q1"><div><a href="#D2-Q1">D2-Q1 · Cell identity</a></div><div><h4>Which cell identities remain represented after treatment?</h4><p>Compare coherent sets of cell-state markers across similar specimens.</p><p><b>Alternative or limitation</b> · The cells easiest to recover may dominate both samples.</p><p><b>What could change our view</b> · The same state recurs under more than one defensible annotation method.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-SC">SC</a> · <a href="#source-AT">AT</a></p></div></article><article class="entry" id="D2-Q2"><div><a href="#D2-Q2">D2-Q2 · Lineage switch</a></div><div><h4>Did cells change state, or did a pre-existing population expand?</h4><p>Look for cell states linked to stable lineage markers across time.</p><p><b>Alternative or limitation</b> · Expression alone cannot establish ancestry.</p><p><b>What could change our view</b> · Independent lineage markers connect observations that appear to represent different states.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-SC">SC</a> · <a href="#source-AT">AT</a></p></div></article><article class="entry" id="D2-Q3"><div><a href="#D2-Q3">D2-Q3 · Marker change</a></div><div><h4>Could a shift in gene regulation be detected before a change in cell proportions?</h4><p>Compare prespecified regulatory signatures across repeated measurements.</p><p><b>Alternative or limitation</b> · A change in sample handling can mimic a new expression program.</p><p><b>What could change our view</b> · A shift persists after controlling for preparation, cell recovery and batch.</p><p>Relevant sources · <a href="#source-SC">SC</a> · <a href="#source-TR">TR</a> · <a href="#source-TX">TX</a></p></div></article><article class="entry" id="D2-Q4"><div><a href="#D2-Q4">D2-Q4 · Target choice</a></div><div><h4>Does a persistent cell state share a dependency across independent models?</h4><p>Compare state-specific functional studies with human expression data.</p><p><b>Alternative or limitation</b> · A marker of cell identity may have no functional role in survival.</p><p><b>What could change our view</b> · An independent functional study changes the priority of a state-associated target.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-AT">AT</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D2-Q5"><div><a href="#D2-Q5">D2-Q5 · Test burden</a></div><div><h4>Which cell-state question could be answered with the least additional burden?</h4><p>Compare the information available from existing material with the demands of new collection.</p><p><b>Alternative or limitation</b> · A smaller sample may miss uncommon states.</p><p><b>What could change our view</b> · The participant values the information and a review identifies a lower-burden way to obtain it.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-PA">PA</a> · <a href="#source-CL">CL</a></p></div></article></div><div class="group"><h3>D3 · Neuroscience</h3><article class="entry" id="D3-Q1"><div><a href="#D3-Q1">D3-Q1 · Neural features</a></div><div><h4>Do surviving cells retain a consistent pattern of neural gene expression?</h4><p>Compare neural signatures within confirmed tumor cells across time.</p><p><b>Alternative or limitation</b> · Adjacent neural tissue could contribute RNA to the sample.</p><p><b>What could change our view</b> · Neural expression remains after excluding non-tumor cells and ambiguous assignments.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-SC">SC</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D3-Q2"><div><a href="#D3-Q2">D3-Q2 · Nerve input</a></div><div><h4>Could signals from nearby nerves explain a survival pattern?</h4><p>Compare spatial observations with independent functional studies of nerve–tumor interactions.</p><p><b>Alternative or limitation</b> · Proximity cannot establish signaling or its direction.</p><p><b>What could change our view</b> · An independent functional study distinguishes nerve signaling from simple proximity.</p><p>Relevant sources · <a href="#source-PA">PA</a> · <a href="#source-AT">AT</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D3-Q3"><div><a href="#D3-Q3">D3-Q3 · Early signal</a></div><div><h4>Which changes in neural activity could be distinguished from changes in cell identity?</h4><p>Look for matched functional measurements and cell-state profiles.</p><p><b>Alternative or limitation</b> · Ion-channel transcripts alone cannot establish electrical activity.</p><p><b>What could change our view</b> · A functional readout corroborates the proposed neural signal over time.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-SC">SC</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D3-Q4"><div><a href="#D3-Q4">D3-Q4 · Neural targets</a></div><div><h4>Which neural interactions merit independent functional testing?</h4><p>Look for a reproducible effect across models with different neural environments.</p><p><b>Alternative or limitation</b> · A dependency in one model might reflect its artificial environment.</p><p><b>What could change our view</b> · A result reproduces across biologically distinct models with appropriate controls.</p><p>Relevant sources · <a href="#source-AT">AT</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D3-Q5"><div><a href="#D3-Q5">D3-Q5 · Cognition</a></div><div><h4>How can the research capture effects on cognition and daily function with minimal burden?</h4><p>Use patient-prioritized measures alongside existing clinical assessments where permitted.</p><p><b>Alternative or limitation</b> · Ability to complete a questionnaire can change with fatigue.</p><p><b>What could change our view</b> · A repeated measure matches a change the participant considers meaningful.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-CL">CL</a> · <a href="#source-TX">TX</a></p></div></article></div><div class="group"><h3>D4 · Metabolism</h3><article class="entry" id="D4-Q1"><div><a href="#D4-Q1">D4-Q1 · Energy use</a></div><div><h4>Which energy-use programs are detectable in persistent cell populations?</h4><p>Compare metabolic gene sets with independent protein or metabolite evidence.</p><p><b>Alternative or limitation</b> · RNA abundance alone cannot measure metabolic flux.</p><p><b>What could change our view</b> · An independent metabolic measurement supports or contradicts the RNA signature.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-SC">SC</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D4-Q2"><div><a href="#D4-Q2">D4-Q2 · Cell cooperation</a></div><div><h4>Could neighboring cells provide resources that support persistence?</h4><p>Compare spatial cell relationships with evidence of metabolite exchange.</p><p><b>Alternative or limitation</b> · Both cell types may be responding to the same local conditions.</p><p><b>What could change our view</b> · An independent study can distinguish exchange between cells from a shared environment.</p><p>Relevant sources · <a href="#source-AT">AT</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D4-Q3"><div><a href="#D4-Q3">D4-Q3 · Metabolic signs</a></div><div><h4>Could a metabolic signal precede a change in conventional measures?</h4><p>Compare prespecified signals against later observations on a common timeline.</p><p><b>Alternative or limitation</b> · Nutrition, inflammation and collection timing can change the same signals.</p><p><b>What could change our view</b> · A prespecified change recurs under comparable conditions before an independent observation.</p><p>Relevant sources · <a href="#source-LB">LB</a> · <a href="#source-TX">TX</a> · <a href="#source-OB">OB</a></p></div></article><article class="entry" id="D4-Q4"><div><a href="#D4-Q4">D4-Q4 · Fuel reliance</a></div><div><h4>Which metabolic dependencies appear selective for persistent tumor cells?</h4><p>Contrast functional findings in tumor models and relevant normal cells.</p><p><b>Alternative or limitation</b> · Alternative nutrients may compensate for a proposed dependency.</p><p><b>What could change our view</b> · The dependence remains detectable across nutrient conditions and against normal-cell comparisons.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D4-Q5"><div><a href="#D4-Q5">D4-Q5 · Nutrition</a></div><div><h4>How might nutrition and physical reserve affect the interpretation of a metabolic change?</h4><p>Read nutritional assessments and functional observations alongside molecular measurements.</p><p><b>Alternative or limitation</b> · A whole-body change may be misattributed to tumor biology.</p><p><b>What could change our view</b> · A change tracks the person’s intake and recovery more closely than the tumor measurement.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-LB">LB</a> · <a href="#source-CL">CL</a></p></div></article></div><div class="group"><h3>D5 · Immunology</h3><article class="entry" id="D5-Q1"><div><a href="#D5-Q1">D5-Q1 · Target display</a></div><div><h4>Which tumor cell populations remain visible to the immune system?</h4><p>Compare tumor antigen presentation and immune recognition measures where available.</p><p><b>Alternative or limitation</b> · An antigen transcript does not prove that a cell displays it.</p><p><b>What could change our view</b> · A separate assay establishes whether the candidate is actually presented to immune cells.</p><p>Relevant sources · <a href="#source-TR">TR</a> · <a href="#source-PA">PA</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D5-Q2"><div><a href="#D5-Q2">D5-Q2 · Immune escape</a></div><div><h4>Could immune exclusion explain persistence in a particular region?</h4><p>Compare spatial immune-cell distributions with tumor-cell states.</p><p><b>Alternative or limitation</b> · A small biopsy may omit the tumor boundary.</p><p><b>What could change our view</b> · Additional regions reproduce the spatial pattern after accounting for missing tissue boundaries.</p><p>Relevant sources · <a href="#source-AT">AT</a> · <a href="#source-PA">PA</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D5-Q3"><div><a href="#D5-Q3">D5-Q3 · Immune signal</a></div><div><h4>Do changes in immune cell populations precede a reproducible tumor signal?</h4><p>Compare matched serial immune profiles and independent tumor measurements.</p><p><b>Alternative or limitation</b> · Infection and supportive care may also alter immune populations.</p><p><b>What could change our view</b> · The association persists after recording concurrent illness and supportive care.</p><p>Relevant sources · <a href="#source-LB">LB</a> · <a href="#source-TX">TX</a> · <a href="#source-SC">SC</a></p></div></article><article class="entry" id="D5-Q4"><div><a href="#D5-Q4">D5-Q4 · Vaccine targets</a></div><div><h4>Which candidate vaccine targets have evidence beyond tumor RNA expression?</h4><p>Compare tumor specificity, antigen presentation, immune recognition and normal tissue evidence.</p><p><b>Alternative or limitation</b> · Expression alone cannot establish recognition, safety or feasibility.</p><p><b>What could change our view</b> · Independent presentation and recognition evidence supports prioritizing an antigen for review.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-TR">TR</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D5-Q5"><div><a href="#D5-Q5">D5-Q5 · Option overlap</a></div><div><h4>How could immune status and study requirements affect later options?</h4><p>Compare clinical assessments and study restrictions with timing and the participant’s priorities.</p><p><b>Alternative or limitation</b> · An early eligibility estimate can become outdated.</p><p><b>What could change our view</b> · An eligibility restriction or a change in the participant’s priorities alters feasibility.</p><p>Relevant sources · <a href="#source-CL">CL</a> · <a href="#source-TX">TX</a> · <a href="#source-OB">OB</a></p></div></article></div><div class="group"><h3>D6 · Evolution &amp; ecology</h3><article class="entry" id="D6-Q1"><div><a href="#D6-Q1">D6-Q1 · Mixed response</a></div><div><h4>Do different sites follow different trajectories over the same interval?</h4><p>Track the same sites across comparable studies and reconcile the report with later interpretations.</p><p><b>Alternative or limitation</b> · One summary of overall response can conceal variation between sites.</p><p><b>What could change our view</b> · Comparable images show reproducibly different trajectories across sites.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a> · <a href="#source-TX">TX</a></p></div></article><article class="entry" id="D6-Q2"><div><a href="#D6-Q2">D6-Q2 · Selection</a></div><div><h4>Can we distinguish selection of a pre-existing population from a shift in cell state?</h4><p>Compare longitudinal expression profiles with independent lineage evidence.</p><p><b>Alternative or limitation</b> · Two expression profiles alone cannot establish how a population arose.</p><p><b>What could change our view</b> · Lineage information distinguishes expansion of an existing group from a state change.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-SC">SC</a> · <a href="#source-AT">AT</a></p></div></article><article class="entry" id="D6-Q3"><div><a href="#D6-Q3">D6-Q3 · Trend change</a></div><div><h4>Can a shift in circulating tumor cell states be distinguished from a change in cell recovery?</h4><p>Compare single-cell RNA profiles from at least two blood collections. Record all attempted collections, cell yields and confidence in tumor identity.</p><p><b>Alternative or limitation</b> · A low-yield sample can hide a population that is still present. The comparison may be inconclusive.</p><p><b>What could change our view</b> · The shift survives sensitivity checks for failed collections, uncertain labels and cell yield.</p><p>Relevant sources · <a href="#source-SC">SC</a> · <a href="#source-CF">CF</a> · <a href="#source-TX">TX</a></p></div></article><article class="entry" id="D6-Q4"><div><a href="#D6-Q4">D6-Q4 · Growth pattern</a></div><div><h4>Could different patterns of growth point to a vulnerability worth testing?</h4><p>Compare site-level trajectories with functional evidence from independent models.</p><p><b>Alternative or limitation</b> · Uneven sampling or imaging technique can create an apparent difference in growth.</p><p><b>What could change our view</b> · The same pattern recurs on comparable studies and an independent model tests the proposed trade-off.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D6-Q5"><div><a href="#D6-Q5">D6-Q5 · Visit burden</a></div><div><h4>How can sampling capture meaningful change without displacing care or recovery?</h4><p>Compare the likely information gained at each proposed time point with the burden the participant accepts.</p><p><b>Alternative or limitation</b> · More frequent sampling may repeat the same measurement without adding insight.</p><p><b>What could change our view</b> · A proposed time point changes an interpretation enough to matter to the participant.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-CL">CL</a> · <a href="#source-TX">TX</a></p></div></article></div><div class="group"><h3>D7 · Spatial biology &amp; biophysics</h3><article class="entry" id="D7-Q1"><div><a href="#D7-Q1">D7-Q1 · Residual sites</a></div><div><h4>Where does disease remain detectable on comparable observations?</h4><p>Follow individual sites across studies with documented technique, comparison scans and anatomical references.</p><p><b>Alternative or limitation</b> · Two reports may describe the same site differently or use different comparison studies.</p><p><b>What could change our view</b> · The same location can be followed using a comparable technique and a documented prior study.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a> · <a href="#source-PA">PA</a></p></div></article><article class="entry" id="D7-Q2"><div><a href="#D7-Q2">D7-Q2 · Brain &amp; fluid</a></div><div><h4>What might explain disagreement between brain imaging and fluid-based observations?</h4><p>Separate anatomical compartments, imaging reads and each fluid assay. Align collection timing and record quality limits.</p><p><b>Alternative or limitation</b> · Different methods can measure different biological features. A single summary can erase that distinction.</p><p><b>What could change our view</b> · Expert review reconciles anatomical location, specimen source and what each method measures.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a> · <a href="#source-CL">CL</a></p></div></article><article class="entry" id="D7-Q3"><div><a href="#D7-Q3">D7-Q3 · Site monitoring</a></div><div><h4>Where would a blood-based measurement be least representative of disease?</h4><p>Compare compartment-specific observations with contemporaneous blood measurements.</p><p><b>Alternative or limitation</b> · Sites may release different amounts of material into circulation.</p><p><b>What could change our view</b> · A new comparable regional observation changes how much weight a blood signal deserves.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a> · <a href="#source-CF">CF</a></p></div></article><article class="entry" id="D7-Q4"><div><a href="#D7-Q4">D7-Q4 · Local options</a></div><div><h4>Which spatial findings would warrant a question about local approaches?</h4><p>Compare the extent, distribution and uncertainty of the findings with independent specialist interpretation.</p><p><b>Alternative or limitation</b> · An apparent boundary in a sampled region may not represent the full extent.</p><p><b>What could change our view</b> · Independent review clarifies whether a finding is spatially limited and merits a clinical discussion.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a> · <a href="#source-PA">PA</a></p></div></article><article class="entry" id="D7-Q5"><div><a href="#D7-Q5">D7-Q5 · Scan tolerance</a></div><div><h4>Could prior imaging answer a question without another burdensome examination?</h4><p>Review image quality and comparability alongside scan tolerance and participant priorities.</p><p><b>Alternative or limitation</b> · Existing images may lack the coverage or resolution the question requires.</p><p><b>What could change our view</b> · Existing images answer the question, or the participant’s preference changes the value of more imaging.</p><p>Relevant sources · <a href="#source-IM">IM</a> · <a href="#source-OB">OB</a> · <a href="#source-CL">CL</a></p></div></article></div><div class="group"><h3>D8 · Host resilience</h3><article class="entry" id="D8-Q1"><div><a href="#D8-Q1">D8-Q1 · Cycle recovery</a></div><div><h4>How does physical recovery vary between treatment intervals?</h4><p>Align measures of daily function and laboratory trends with documented exposure and recovery intervals.</p><p><b>Alternative or limitation</b> · The easiest days to measure may be the least representative.</p><p><b>What could change our view</b> · A recovery pattern recurs across comparable intervals and aligns with daily function.</p><p>Relevant sources · <a href="#source-LB">LB</a> · <a href="#source-TX">TX</a> · <a href="#source-OB">OB</a></p></div></article><article class="entry" id="D8-Q2"><div><a href="#D8-Q2">D8-Q2 · Pulse history</a></div><div><h4>What might explain a repeated change in resting pulse over time?</h4><p>Review the measurement setting, activity, timing, exposures and documented clinical context together.</p><p><b>Alternative or limitation</b> · A pulse measured after exertion may be mistaken for a resting value.</p><p><b>What could change our view</b> · The trend persists in comparable settings after considering activity, timing and concurrent events.</p><p>Relevant sources · <a href="#source-LB">LB</a> · <a href="#source-CL">CL</a> · <a href="#source-TX">TX</a></p></div></article><article class="entry" id="D8-Q3"><div><a href="#D8-Q3">D8-Q3 · Reserve loss</a></div><div><h4>Which early signs of reduced reserve matter most to the person participating?</h4><p>Compare patient-prioritized changes with dated clinical observations.</p><p><b>Alternative or limitation</b> · A missing observation on a difficult day can make recovery look smoother than it was.</p><p><b>What could change our view</b> · A change in daily function is confirmed independently or explained by missing observations.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-LB">LB</a> · <a href="#source-CL">CL</a></p></div></article><article class="entry" id="D8-Q4"><div><a href="#D8-Q4">D8-Q4 · Symptom relief</a></div><div><h4>Which symptom changes might indicate a meaningful opportunity to improve daily function?</h4><p>Compare the participant’s priorities with repeated measures of comfort and activity across time.</p><p><b>Alternative or limitation</b> · A change that follows an intervention can have other explanations.</p><p><b>What could change our view</b> · A repeat observation separates a meaningful change in comfort from changes in reporting.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-TX">TX</a> · <a href="#source-CL">CL</a></p></div></article><article class="entry" id="D8-Q5"><div><a href="#D8-Q5">D8-Q5 · Strength &amp; goals</a></div><div><h4>What would make participation too burdensome to continue?</h4><p>Agree on priorities for rest, mobility, time at home and the freedom to pause or withdraw.</p><p><b>Alternative or limitation</b> · Priorities can change. Earlier consent cannot substitute for a current conversation.</p><p><b>What could change our view</b> · The participant’s goals or acceptable burden change, even if biological measures remain stable.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-CL">CL</a></p></div></article></div><div class="group"><h3>D9 · Computational engineering</h3><article class="entry" id="D9-Q1"><div><a href="#D9-Q1">D9-Q1 · Concordance</a></div><div><h4>Which findings agree across genuinely independent sources or analyses?</h4><p>Trace findings back to original measurements. Compare annotations across references and retain unclassified cells.</p><p><b>Alternative or limitation</b> · Separate summaries, algorithms or reviewers may all depend on the same original observation.</p><p><b>What could change our view</b> · The finding survives an independent analysis that does not reuse the same labels.</p><p>Relevant sources · <a href="#source-EV">EV</a> · <a href="#source-SC">SC</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D9-Q2"><div><a href="#D9-Q2">D9-Q2 · Discordance</a></div><div><h4>Can a conflict be explained by a source, assay or processing difference?</h4><p>Compare source versions, specimen identity, coverage, processing batches, platforms and controls.</p><p><b>Alternative or limitation</b> · When time and batch always coincide, their effects may be inseparable.</p><p><b>What could change our view</b> · A shared identifier, assay difference or batch pattern explains the apparent conflict.</p><p>Relevant sources · <a href="#source-EV">EV</a> · <a href="#source-TD">TD</a> · <a href="#source-TR">TR</a></p></div></article><article class="entry" id="D9-Q3"><div><a href="#D9-Q3">D9-Q3 · Lead time</a></div><div><h4>Does a prespecified signal predict a later observation in data withheld from the analysis?</h4><p>Freeze the definition before reviewing the next measurement and compare it with a simple baseline.</p><p><b>Alternative or limitation</b> · Building the signal after seeing the outcome inflates apparent accuracy.</p><p><b>What could change our view</b> · A frozen prediction anticipates a later observation more usefully than a simple baseline.</p><p>Relevant sources · <a href="#source-EV">EV</a> · <a href="#source-IM">IM</a> · <a href="#source-LB">LB</a></p></div></article><article class="entry" id="D9-Q4"><div><a href="#D9-Q4">D9-Q4 · Signal value</a></div><div><h4>Which candidate dependencies remain credible under different model assumptions?</h4><p>Vary assumptions and seek independent biological evidence for the strongest candidates.</p><p><b>Alternative or limitation</b> · Agreement among models is insufficient to establish biological validity.</p><p><b>What could change our view</b> · Independent biological evidence changes the ranking after assumptions are varied.</p><p>Relevant sources · <a href="#source-EV">EV</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D9-Q5"><div><a href="#D9-Q5">D9-Q5 · Family workload</a></div><div><h4>Which tasks can be removed while preserving information important to the family?</h4><p>Compare the information lost by omitting a task with its reported time and burden.</p><p><b>Alternative or limitation</b> · A workflow can look efficient while leaving unmeasured work to a caregiver.</p><p><b>What could change our view</b> · Removing a task preserves the important signals and reduces the work the family reports.</p><p>Relevant sources · <a href="#source-EV">EV</a> · <a href="#source-OB">OB</a></p></div></article></div><div class="group"><h3>D10 · Clinical translation</h3><article class="entry" id="D10-Q1"><div><a href="#D10-Q1">D10-Q1 · Plan review</a></div><div><h4>Which persistent findings belong in the next clinical review?</h4><p>Check the measurement, clinical relevance and timing against the documented plan with the treating team.</p><p><b>Alternative or limitation</b> · An exploratory measure may have no validated clinical counterpart.</p><p><b>What could change our view</b> · Clinicians verify that the measurement and its timing can inform a real decision.</p><p>Relevant sources · <a href="#source-CL">CL</a> · <a href="#source-TX">TX</a> · <a href="#source-EV">EV</a></p></div></article><article class="entry" id="D10-Q2"><div><a href="#D10-Q2">D10-Q2 · Uneven effects</a></div><div><h4>Why might the same exposure be associated with different changes across sites?</h4><p>Compare site-level evidence with timing and human observations relevant to each proposed mechanism.</p><p><b>Alternative or limitation</b> · A temporal association alone cannot explain unequal responses.</p><p><b>What could change our view</b> · A review accounts for exposure and measurement differences across sites before favoring a mechanism.</p><p>Relevant sources · <a href="#source-TX">TX</a> · <a href="#source-IM">IM</a> · <a href="#source-RP">RP</a></p></div></article><article class="entry" id="D10-Q3"><div><a href="#D10-Q3">D10-Q3 · Referral timing</a></div><div><h4>Could an earlier signal provide useful time for a referral discussion?</h4><p>Compare assay turnaround, review dates, current protocol requirements and referral windows.</p><p><b>Alternative or limitation</b> · Earlier detection alone does not establish useful lead time or benefit.</p><p><b>What could change our view</b> · A verified study window and turnaround estimate identify when a referral question becomes useful.</p><p>Relevant sources · <a href="#source-CL">CL</a> · <a href="#source-EV">EV</a> · <a href="#source-EX">EX</a></p></div></article><article class="entry" id="D10-Q4"><div><a href="#D10-Q4">D10-Q4 · Next options</a></div><div><h4>What would move a potential vulnerability from a laboratory hypothesis to a credible clinical question?</h4><p>Assess human evidence, achievable exposure, safety and relevant trial requirements with clinicians.</p><p><b>Alternative or limitation</b> · Evidence from another cancer type may not transfer.</p><p><b>What could change our view</b> · Human evidence, eligibility and safety review change the priority of a clinical question.</p><p>Relevant sources · <a href="#source-TD">TD</a> · <a href="#source-EX">EX</a> · <a href="#source-CL">CL</a></p></div></article><article class="entry" id="D10-Q5"><div><a href="#D10-Q5">D10-Q5 · Patient choice</a></div><div><h4>How can research preserve future care options and trial eligibility?</h4><p>Ask the treating team and participant to review scheduling, tissue use and competing study requirements.</p><p><b>Alternative or limitation</b> · A research request could consume material needed for a later decision.</p><p><b>What could change our view</b> · The participant chooses to pause, redirect or decline a proposed investigation.</p><p>Relevant sources · <a href="#source-OB">OB</a> · <a href="#source-CL">CL</a> · <a href="#source-PA">PA</a></p></div></article></div></details></div></section>
+<section id="methods"><div class="container space"><div class="eyebrow">Research methodology</div><h2>How we investigate change</h2><p class="intro">We follow one person over time. For each observation we ask what changed, how it was measured and what else could explain it. A single case can generate hypotheses. It cannot establish causation.</p><div class="layers"><div><h3>Record</h3><p>What was observed, by whom and when? We distinguish the original measurement, a signed interpretation and a family account.</p></div><div><h3>Literature</h3><p>What does an independent source support? Identify the paper, access limits and evidence type, from computation and laboratory models to animal and human studies.</p></div><div><h3>Inference</h3><p>What do we think it means? Document alternatives, assumptions and uncertainty. Agreement between AI tools adds no independent biological measurement.</p></div></div><ol class="methodgrid"><li><h3 class="methodhead"><span>1</span>Observe</h3><p>Separate the event from its documentation. Record when a specimen was collected, an image acquired or a change noticed, then when each report or correction became available.</p></li><li><h3 class="methodhead"><span>2</span>Verify</h3><p>Check the original source, its version, units and limits. Keep the document, the extracted passage and the reviewer’s interpretation distinct. Link a later addendum to the earlier statement.</p></li><li><h3 class="methodhead"><span>3</span>Model</h3><p>Align comparable observations by specimen, anatomical site, assay and exposure. Account for missing intervals, changing methods and failed collections. Keep a record of exclusions and analysis versions.</p></li><li><h3 class="methodhead"><span>4</span>Hypothesize</h3><p>State the biological explanation and at least one plausible alternative. Map the question only to relevant clusters. A person reviews each proposed link before it changes an investigation.</p></li><li><h3 class="methodhead"><span>5</span>Evaluate</h3><p>Specify the observation that would distinguish the explanations. Record a prediction before seeing the next result. Track post hoc explanations separately and label the premise supported, contradicted or unresolved.</p></li><li><h3 class="methodhead"><span>6</span>Clinician review</h3><p>Turn a relevant finding into a question for the treating team. Weigh uncertainty, safety, sample use, functional reserve and the participant’s goals. A research flag cannot change a clinical conclusion.</p></li><li><h3 class="methodhead"><span>7</span>Measure</h3><p>Prefer existing evidence when it can answer the question. For any proposed collection, define comparability, quality criteria and reasons to stop in advance. Preserve failed attempts in the denominator.</p></li><li><h3 class="methodhead"><span>8</span>Update</h3><p>Compare the next observation with the dated prediction. Retain earlier reasoning, contrary evidence and the reviewer’s decision. Reopen only the affected clusters and state what remains unknown.</p></li></ol><div class="notes"><h3>When a sample yields few cells</h3><p>We would first ask whether recovery changed across collections (<a href="#D6-Q3">D6-Q3</a>). An independent check of cell labels (<a href="#D9-Q1">D9-Q1</a>) could challenge the apparent shift. If the comparison remains unresolved, we would ask whether another measurement is worth the burden (<a href="#D8-Q5">D8-Q5</a>).</p><p>We prioritize safety and time-sensitive results, then questions with a path to clinical review, followed by exploratory mechanisms. A new result can leave most of the matrix unchanged.</p></div></div></section>
+<section id="research" class="container space" aria-labelledby="program-title">
+  <div class="eyebrow">Small-cell lung cancer · N-of-one research</div>
+  <div class="sectionhead">
+    <h2 id="program-title">Research programs</h2>
+    <button id="print" type="button" class="plain">Print both briefs</button>
+  </div>
+  <p class="intro">Which cells persist through treatment? Could an existing medicine reach a vulnerability they share? These two proposed programs draw on the same 50 research questions.</p>
+  <div class="program-nav" role="group" aria-label="Jump to a research brief">
+    <a href="#single-cell">01 &nbsp; Longitudinal single-cell oncology</a>
+    <a href="#repurposing">02 &nbsp; Precision drug repurposing</a>
+    <a href="#progress">Progress</a>
+  </div>
+  <article class="program" id="single-cell" aria-labelledby="sc-title">
+    <div class="prog-head">
+      <div class="folio" aria-hidden="true">01</div>
+      <div><p class="phase" data-number="01">Feasibility review sought</p>
+      <h3 id="sc-title">Longitudinal single-cell oncology</h3></div>
+    </div>
+    <div class="program-body">
+      <div class="program-ask">
+        <p class="ask">Can blood samples taken at different times tell us which tumor cell states persist?</p>
+        <p>We welcome proposals for a privately funded feasibility review of a single-participant study. The initial review requires no specimens. The longitudinal dataset is proposed.</p>
+        <div class="program-actions">
+          <a class="btn" href="mailto:vk@evolveoncology.org?subject=Single-cell%20feasibility%20inquiry">Discuss feasibility</a>
+          <a class="plain" href="single-cell-protocol.txt" download="single-cell-protocol.txt">Download proposed protocol (TXT)</a>
+        </div>
+      </div>
+      <div class="reason">
+        <h4>What we want to compare</h4>
+        <p>We would compare RNA measurements from individual circulating tumor cells across at least two blood collections. A change in cell recovery or sample handling could look like a shift in the tumor.</p>
+        <h4>What would count as a useful answer</h4>
+        <p>How often can a laboratory recover enough cells at both time points? We ask reviewers to count failed collections as well as successful ones, define quality thresholds, estimate costs and explain when to stop. A finding of infeasibility would protect time and scarce material.</p>
+        <h4>Where tissue fits</h4>
+        <p>Archived tissue could provide a separate reference if available and appropriate. Specimen type alone could explain differences between earlier tissue and later blood. Clinical needs come first.</p>
+        <p class="related">This proposed protocol builds on Evolve’s public single-cell feasibility brief and <a href="#source-SC">serial RNA catalog entry</a>. See the <a href="#reading">independent studies</a> that frame the question.</p>
+      </div>
+    </div>
+    <details class="prog-path"><summary>Explore the five questions for single-cell research</summary><ol><li><b>Q1 · Persistence</b><div class="cluster-nav"><a href="#D2-Q1">D2-Q1 · Cell identity</a> <a href="#D6-Q1">D6-Q1 · Mixed response</a></div></li><li><b>Q2 · Mechanism</b><div class="cluster-nav"><a href="#D6-Q2">D6-Q2 · Selection</a></div></li><li><b>Q3 · Detection</b><div class="cluster-nav"><a href="#D6-Q3">D6-Q3 · Trend change</a> <a href="#D9-Q3">D9-Q3 · Lead time</a></div></li><li><b>Q4 · Vulnerability</b><div class="cluster-nav"><a href="#D2-Q4">D2-Q4 · Target choice</a></div></li><li><b>Q5 · Resilience</b><div class="cluster-nav"><a href="#D1-Q5">D1-Q5 · Tissue reserve</a> <a href="#D8-Q5">D8-Q5 · Strength &amp; goals</a></div></li></ol></details>
+  </article>
+  <article class="program" id="repurposing" aria-labelledby="pr-title">
+    <div class="prog-head">
+      <div class="folio" aria-hidden="true">02</div>
+      <div><p class="phase" data-number="02">Proposed research</p>
+      <h3 id="pr-title">Precision drug repurposing</h3></div>
+    </div>
+    <div class="program-body">
+      <div class="program-ask">
+        <p class="ask">Could an existing medicine act on a vulnerability in a persistent tumor cell at an exposure people can tolerate?</p>
+        <p>We propose to compare computational predictions for small-cell lung cancer (SCLC) with independent evidence about how medicines act in people. The first stage would use public data. This brief describes a research question and a proposed method.</p>
+        <div class="program-actions">
+          <a class="btn" href="mailto:vk@evolveoncology.org?subject=Precision%20drug%20repurposing%20research%20inquiry">Discuss a research proposal</a>
+          <a class="plain" href="repurposing-protocol.txt" download="repurposing-protocol.txt">Download proposed protocol (TXT)</a>
+        </div>
+      </div>
+      <div class="reason">
+        <h4>Start with a reproducible screen</h4>
+        <p>We propose to examine all SCLC entries in <a href="https://huggingface.co/datasets/everycure/matrix-scores">Every Cure’s public MATRIX dataset</a>. We would record missing scores and prior uses, then check human studies independently, including negative results. A high rank alone cannot establish benefit.</p>
+        <h4>Test the mechanism and its limits</h4>
+        <p>Does the target matter to the tumor? Could enough active drug reach the relevant tissue? Reviewers would compare tumor biology with normal-tissue references, examine human exposure and look for conflicting findings, interactions and risks to recovery.</p>
+        <h4>Explain what would change the decision</h4>
+        <p>Each review would document reasons to investigate further, wait for evidence or set a candidate aside. We would revisit only affected questions as new observations arrive. Clinical decisions stay with the patient and treating team.</p>
+        <p class="related">Two questions from Evolve’s public matrix frame this proposal. How robust is a signal (D9-Q4)? What evidence would justify clinical review (D10-Q4)? Every Cure’s public scores are a possible external input. No affiliation or endorsement is implied.</p>
+      </div>
+    </div>
+    <details class="prog-path"><summary>Explore the five questions for repurposing</summary><ol><li><b>Q1 · Persistence</b><div class="cluster-nav"><a href="#D1-Q1">D1-Q1 · Persistent DNA</a> <a href="#D2-Q1">D2-Q1 · Cell identity</a> <a href="#D7-Q1">D7-Q1 · Residual sites</a></div></li><li><b>Q2 · Mechanism</b><div class="cluster-nav"><a href="#D5-Q2">D5-Q2 · Immune escape</a> <a href="#D6-Q2">D6-Q2 · Selection</a></div></li><li><b>Q3 · Detection</b><div class="cluster-nav"><a href="#D6-Q3">D6-Q3 · Trend change</a> <a href="#D9-Q3">D9-Q3 · Lead time</a></div></li><li><b>Q4 · Vulnerability</b><div class="cluster-nav"><a href="#D3-Q4">D3-Q4 · Neural targets</a> <a href="#D4-Q4">D4-Q4 · Fuel reliance</a> <a href="#D9-Q4">D9-Q4 · Signal value</a> <a href="#D10-Q4">D10-Q4 · Next options</a></div></li><li><b>Q5 · Resilience</b><div class="cluster-nav"><a href="#D8-Q5">D8-Q5 · Strength &amp; goals</a> <a href="#D10-Q5">D10-Q5 · Patient choice</a></div></li></ol></details>
+  </article>
+  <div class="progress" id="progress">
+    <h3>Research progress</h3>
+    <div class="milestones">
+      <p><time datetime="2026-12-17">17 Dec 2026</time><span>Our <a href="#data">public inventory</a> describes 16 sources, including proposed collections and external references.</span></p>
+      <p><time datetime="2026-12-19">19 Dec 2026</time><span>The two draft protocols outline proposed research. They report no study approvals, partnerships or results.</span></p>
+    </div>
+  </div>
+  <p class="research-guard">Research inquiries only. Please omit identifying details, medical records and attachments. See <a href="#collaborate">how to work with us</a> or <a href="#access">how we review access requests</a>.</p>
+</section>
+<section id="data" class="tint"><div class="container space"><div class="eyebrow">Public metadata · 17 December 2026</div><div class="sectionhead"><h2>Dataset inventory</h2><a class="plain" href="inventory.csv" download>Download catalog metadata (CSV)</a></div><p class="intro">This public catalog describes sources for an N-of-one study. Some entries refer to existing collections and others describe proposed research. Reported counts refer to packaging. Collections can overlap.</p><p class="policy">Reported descriptions have not been independently audited. Derived sources need validation. Unresolved entries have open questions. Proposed collections are research goals. External sources have their own terms. Expand an entry for limitations and related questions.</p><p class="catalog-note"><strong>What the CSV contains</strong><br>Descriptions, collection counts where reported, fields to check and links to research questions. Underlying records, images and genomic files are not included. Links inside both CSVs point to the public website. <a href="#access">Explore proposed public and restricted dataset releases</a>.</p>
+<div class="inventorytools" role="group" aria-label="Inventory filters"><button type="button" data-kind="All" aria-pressed="true">All (16)</button><button type="button" data-kind="Reported" aria-pressed="false">Reported (10)</button><button type="button" data-kind="Derived" aria-pressed="false">Derived (2)</button><button type="button" data-kind="Unresolved" aria-pressed="false">Unresolved (1)</button><button type="button" data-kind="Proposed" aria-pressed="false">Proposed (2)</button><button type="button" data-kind="External" aria-pressed="false">External (1)</button><button type="button" class="plain" id="expand">Expand visible entries</button></div><output aria-live="polite" id="inventory-status">Showing 16 of 16 entries.</output><div class="inventory"><details class="dataset" id="source-CL" data-state="Reported"><summary><span class="code">CL</span><strong>Clinical documents</strong><span class="state">Reported</span><span class="info">MyChart text records and PDF exports. The document count and coverage of the clinical timeline remain unverified.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Index the encounter, author role, event and signing times, version, page and correction history. Connect each extracted statement to its source passage.</p></div><div><h3>Interpretation limits</h3><p>A copied note can repeat a prior claim. A summary or transcription cannot replace an original report.</p></div><div><h3>Relevant investigations</h3><p><a href="#D2-Q5">D2-Q5</a> · <a href="#D3-Q5">D3-Q5</a> · <a href="#D4-Q5">D4-Q5</a> · <a href="#D5-Q5">D5-Q5</a> · <a href="#D6-Q5">D6-Q5</a> · <a href="#D7-Q2">D7-Q2</a> · <a href="#D7-Q5">D7-Q5</a> · <a href="#D8-Q2">D8-Q2</a> · <a href="#D8-Q3">D8-Q3</a> · <a href="#D8-Q4">D8-Q4</a> · <a href="#D8-Q5">D8-Q5</a> · <a href="#D10-Q1">D10-Q1</a> · <a href="#D10-Q3">D10-Q3</a> · <a href="#D10-Q4">D10-Q4</a> · <a href="#D10-Q5">D10-Q5</a></p></div><div><a class="plain" href="#access" data-pick="CL">Add to email inquiry</a></div></div></details><details class="dataset" id="source-LB" data-state="Reported"><summary><span class="code">LB</span><strong>Laboratory results</strong><span class="state">Reported</span><span class="info">Dated laboratory results in portal records and extracts. Availability of structured exports is unconfirmed.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>One row per analyte and specimen. Retain original units, reference interval, collection and result times, flags, method and any later correction.</p></div><div><h3>Interpretation limits</h3><p>A missing value differs from a negative result. Compare units, assay changes and collection context before looking for trends.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q3">D1-Q3</a> · <a href="#D4-Q3">D4-Q3</a> · <a href="#D4-Q5">D4-Q5</a> · <a href="#D5-Q3">D5-Q3</a> · <a href="#D8-Q1">D8-Q1</a> · <a href="#D8-Q2">D8-Q2</a> · <a href="#D8-Q3">D8-Q3</a> · <a href="#D9-Q3">D9-Q3</a></p></div><div><a class="plain" href="#access" data-pick="LB">Add to email inquiry</a></div></div></details><details class="dataset" id="source-TX" data-state="Derived"><summary><span class="code">TX</span><strong>Care and exposure timeline</strong><span class="state">Derived</span><span class="info">A reconstruction from clinical documentation. The timeline requires reconciliation with administration records before research use.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Separate intended, ordered, administered, held and discontinued exposures. Keep timing, source and uncertainty for each event.</p></div><div><h3>Interpretation limits</h3><p>A scheduled treatment is not proof of exposure. Interventions and sampling may be responses to the same underlying change.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q1">D1-Q1</a> · <a href="#D2-Q3">D2-Q3</a> · <a href="#D3-Q5">D3-Q5</a> · <a href="#D4-Q3">D4-Q3</a> · <a href="#D5-Q3">D5-Q3</a> · <a href="#D5-Q5">D5-Q5</a> · <a href="#D6-Q1">D6-Q1</a> · <a href="#D6-Q3">D6-Q3</a> · <a href="#D6-Q5">D6-Q5</a> · <a href="#D8-Q1">D8-Q1</a> · <a href="#D8-Q2">D8-Q2</a> · <a href="#D8-Q4">D8-Q4</a> · <a href="#D10-Q1">D10-Q1</a> · <a href="#D10-Q2">D10-Q2</a></p></div><div><a class="plain" href="#access" data-pick="TX">Add to email inquiry</a></div></div></details><details class="dataset" id="source-IM" data-state="Reported"><summary><span class="code">IM</span><strong>Imaging in DICOM</strong><span class="state">Reported</span><span class="info">215 independent ZIP archives described as DICOM. The number of distinct studies, series and complete examinations is unverified.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Index modality, body region, acquisition, series, image instances and relevant prior studies. Check duplicate instances, missing series and links to reports.</p></div><div><h3>Interpretation limits</h3><p>Archive boundaries do not define studies. Review metadata and visible image annotations before considering any derivative.</p></div><div><h3>Relevant investigations</h3><p><a href="#D6-Q1">D6-Q1</a> · <a href="#D6-Q4">D6-Q4</a> · <a href="#D7-Q1">D7-Q1</a> · <a href="#D7-Q2">D7-Q2</a> · <a href="#D7-Q3">D7-Q3</a> · <a href="#D7-Q4">D7-Q4</a> · <a href="#D7-Q5">D7-Q5</a> · <a href="#D9-Q3">D9-Q3</a> · <a href="#D10-Q2">D10-Q2</a></p></div><div><a class="plain" href="#access" data-pick="IM">Add to email inquiry</a></div></div></details><details class="dataset" id="source-PN" data-state="Reported"><summary><span class="code">PN</span><strong>Image exports in PNG</strong><span class="state">Reported</span><span class="info">116 ZIP archives described as PNG exports. Overlap with DICOM material and the completeness of each series are unknown.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Track source study, view, image order and export settings where known. Preserve the relationship to the native acquisition when it can be established.</p></div><div><h3>Interpretation limits</h3><p>A rendered image may omit spatial calibration, acquisition details or frames. A second rendering is not independent evidence.</p></div><div><h3>Relevant investigations</h3><p>Awaiting archive reconciliation</p></div><div><a class="plain" href="#access" data-pick="PN">Add to email inquiry</a></div></div></details><details class="dataset" id="source-RP" data-state="Reported"><summary><span class="code">RP</span><strong>Imaging reports</strong><span class="state">Reported</span><span class="info">One archive described as containing 25 reports. Formats, signature status, revisions and one-to-one study matches still require review.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Link reports, comparison studies, individual findings and later addenda. Keep the report text distinct from an independent image read.</p></div><div><h3>Interpretation limits</h3><p>An absent mention is not a negative finding. Resolve disagreements about location and technique before comparing measurements.</p></div><div><h3>Relevant investigations</h3><p><a href="#D6-Q1">D6-Q1</a> · <a href="#D6-Q4">D6-Q4</a> · <a href="#D7-Q1">D7-Q1</a> · <a href="#D7-Q2">D7-Q2</a> · <a href="#D7-Q3">D7-Q3</a> · <a href="#D7-Q4">D7-Q4</a> · <a href="#D10-Q2">D10-Q2</a></p></div><div><a class="plain" href="#access" data-pick="RP">Add to email inquiry</a></div></div></details><details class="dataset" id="source-SP" data-state="Unresolved"><summary><span class="code">SP</span><strong>Multipart archives</strong><span class="state">Unresolved</span><span class="info">Seven oversized split files are listed separately. Their formats, completeness and relationship to the other archives remain unknown.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Determine part order and parent archive, check integrity and reconcile the contents with existing collections before counting anything.</p></div><div><h3>Interpretation limits</h3><p>Seven files could belong to fewer logical objects. These files are excluded from interpretable study totals.</p></div><div><h3>Relevant investigations</h3><p>Awaiting archive reconciliation</p></div><div>Awaiting file identification.</div></div></details><details class="dataset" id="source-PA" data-state="Reported"><summary><span class="code">PA</span><strong>Pathology and specimen history</strong><span class="state">Reported</span><span class="info">Diagnostic pathology information and references to archived tissue. Original slide files, remaining material and permission to use tissue are unconfirmed.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Distinguish specimen, block, preparation, sampled region, stain, report and interpretation. Track commitments and material already used.</p></div><div><h3>Interpretation limits</h3><p>A report cannot establish what material is still available. Clinical needs and the participant’s wishes take precedence over research.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q2">D1-Q2</a> · <a href="#D1-Q5">D1-Q5</a> · <a href="#D2-Q5">D2-Q5</a> · <a href="#D3-Q2">D3-Q2</a> · <a href="#D5-Q1">D5-Q1</a> · <a href="#D5-Q2">D5-Q2</a> · <a href="#D7-Q1">D7-Q1</a> · <a href="#D7-Q4">D7-Q4</a> · <a href="#D10-Q5">D10-Q5</a></p></div><div><a class="plain" href="#access" data-pick="PA">Add to email inquiry</a></div></div></details><details class="dataset" id="source-TD" data-state="Reported"><summary><span class="code">TD</span><strong>Tumor DNA profiles</strong><span class="state">Reported</span><span class="info">Report-level tumor sequencing information. Raw reads, alignments, variant files and matched normal material have no confirmed release status.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Describe platform, reference build, coverage, purity, variants, copy number, assay limitations and provenance of each interpretation.</p></div><div><h3>Interpretation limits</h3><p>Distinguish regions outside assay scope from negative calls. Resolve annotation differences before calling two findings discordant.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q1">D1-Q1</a> · <a href="#D1-Q2">D1-Q2</a> · <a href="#D1-Q3">D1-Q3</a> · <a href="#D1-Q4">D1-Q4</a> · <a href="#D1-Q5">D1-Q5</a> · <a href="#D2-Q2">D2-Q2</a> · <a href="#D5-Q4">D5-Q4</a> · <a href="#D6-Q2">D6-Q2</a> · <a href="#D9-Q2">D9-Q2</a> · <a href="#D10-Q4">D10-Q4</a></p></div><div><a class="plain" href="#access" data-pick="TD">Add to email inquiry</a></div></div></details><details class="dataset" id="source-TR" data-state="Reported"><summary><span class="code">TR</span><strong>Bulk tumor RNA and markers</strong><span class="state">Reported</span><span class="info">Expression summaries and marker assessments. Availability of raw counts, slide images and reference distributions requires confirmation.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Keep transcript abundance, cohort-relative scores and protein measurements separate. Record platform, normalization, tissue context and comparator.</p></div><div><h3>Interpretation limits</h3><p>A bulk score mixes cell populations. It cannot by itself establish a cell-level state, protein localization or function.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q2">D1-Q2</a> · <a href="#D1-Q4">D1-Q4</a> · <a href="#D1-Q5">D1-Q5</a> · <a href="#D2-Q1">D2-Q1</a> · <a href="#D2-Q3">D2-Q3</a> · <a href="#D2-Q4">D2-Q4</a> · <a href="#D3-Q1">D3-Q1</a> · <a href="#D3-Q3">D3-Q3</a> · <a href="#D4-Q1">D4-Q1</a> · <a href="#D4-Q4">D4-Q4</a> · <a href="#D5-Q1">D5-Q1</a> · <a href="#D5-Q4">D5-Q4</a> · <a href="#D9-Q2">D9-Q2</a></p></div><div><a class="plain" href="#access" data-pick="TR">Add to email inquiry</a></div></div></details><details class="dataset" id="source-CF" data-state="Reported"><summary><span class="code">CF</span><strong>Blood-based molecular profiles</strong><span class="state">Reported</span><span class="info">Report-level circulating DNA information. A comparable series across time and release of underlying sequence data remain unverified.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Index specimen type, collection context, assay targets, tumor fraction, limits of detection and whether each signal was evaluable.</p></div><div><h3>Interpretation limits</h3><p>Low signal can leave a comparison unresolved. Circulating DNA and intact circulating cells answer different questions.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q1">D1-Q1</a> · <a href="#D1-Q3">D1-Q3</a> · <a href="#D6-Q3">D6-Q3</a> · <a href="#D7-Q3">D7-Q3</a></p></div><div><a class="plain" href="#access" data-pick="CF">Add to email inquiry</a></div></div></details><details class="dataset" id="source-OB" data-state="Reported"><summary><span class="code">OB</span><strong>Function and participant priorities</strong><span class="state">Reported</span><span class="info">Patient and family accounts of function, symptoms, burden and preferences. These are private accounts with variable coverage.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Distinguish reporter, timing, context, direct observation and later recollection. Treat preferences as revisable and separately permissioned.</p></div><div><h3>Interpretation limits</h3><p>Reporting can change with daily demands. Unrecorded intervals cannot be interpreted as stability.</p></div><div><h3>Relevant investigations</h3><p><a href="#D2-Q5">D2-Q5</a> · <a href="#D3-Q5">D3-Q5</a> · <a href="#D4-Q3">D4-Q3</a> · <a href="#D4-Q5">D4-Q5</a> · <a href="#D5-Q5">D5-Q5</a> · <a href="#D6-Q5">D6-Q5</a> · <a href="#D7-Q5">D7-Q5</a> · <a href="#D8-Q1">D8-Q1</a> · <a href="#D8-Q3">D8-Q3</a> · <a href="#D8-Q4">D8-Q4</a> · <a href="#D8-Q5">D8-Q5</a> · <a href="#D9-Q5">D9-Q5</a> · <a href="#D10-Q5">D10-Q5</a></p></div><div><a class="plain" href="#access" data-pick="OB">Add to email inquiry</a></div></div></details><details class="dataset" id="source-EV" data-state="Derived"><summary><span class="code">EV</span><strong>Evidence and analysis ledger</strong><span class="state">Derived</span><span class="info">Proposed research views of source-linked findings, open disagreements, investigations and subsequent reviews. Coverage has not been audited.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Track source version, locator, observation, alternatives, prediction timestamp, review author, decision and superseding evidence. Record software and model versions.</p></div><div><h3>Interpretation limits</h3><p>Summaries and model outputs may share a source. Agreement between them adds no independent observation.</p></div><div><h3>Relevant investigations</h3><p><a href="#D9-Q1">D9-Q1</a> · <a href="#D9-Q2">D9-Q2</a> · <a href="#D9-Q3">D9-Q3</a> · <a href="#D9-Q4">D9-Q4</a> · <a href="#D9-Q5">D9-Q5</a> · <a href="#D10-Q1">D10-Q1</a> · <a href="#D10-Q3">D10-Q3</a></p></div><div><a class="plain" href="#access" data-pick="EV">Add to email inquiry</a></div></div></details><details class="dataset" id="source-SC" data-state="Proposed"><summary><span class="code">SC</span><strong>Serial single-cell RNA</strong><span class="state">Proposed</span><span class="info">A feasibility question for circulating tumor cells from repeated blood collections. No completed longitudinal single-cell dataset is claimed.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Requested outputs include a gene-by-cell matrix, cell identity confidence, recovery counts, failed collections, sample and batch annotations, exclusions and quality metrics.</p></div><div><h3>Interpretation limits</h3><p>Assess comparability and recovery before interpretation. A tissue reference and a later blood sample alone cannot separate elapsed time from specimen type.</p></div><div><h3>Relevant investigations</h3><p><a href="#D2-Q1">D2-Q1</a> · <a href="#D2-Q2">D2-Q2</a> · <a href="#D2-Q3">D2-Q3</a> · <a href="#D3-Q1">D3-Q1</a> · <a href="#D3-Q3">D3-Q3</a> · <a href="#D4-Q1">D4-Q1</a> · <a href="#D5-Q3">D5-Q3</a> · <a href="#D6-Q2">D6-Q2</a> · <a href="#D6-Q3">D6-Q3</a> · <a href="#D9-Q1">D9-Q1</a></p></div><div><a class="plain" href="#collaborate">Discuss feasibility</a></div></div></details><details class="dataset" id="source-AT" data-state="Proposed"><summary><span class="code">AT</span><strong>Archived tissue reference</strong><span class="state">Proposed</span><span class="info">Possible cell- or nucleus-level expression reference from fixed tissue. Feasibility, specimen availability, approvals and laboratory participation are open.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Seek a pathology review of existing documentation first. Proposed outputs include preparation details, expression matrix, annotations, quality metrics and failure reasons.</p></div><div><h3>Interpretation limits</h3><p>Preserve scarce tissue. Processing and tissue composition can explain differences from blood or from fresh reference material.</p></div><div><h3>Relevant investigations</h3><p><a href="#D2-Q1">D2-Q1</a> · <a href="#D2-Q2">D2-Q2</a> · <a href="#D2-Q4">D2-Q4</a> · <a href="#D3-Q2">D3-Q2</a> · <a href="#D3-Q4">D3-Q4</a> · <a href="#D4-Q2">D4-Q2</a> · <a href="#D5-Q2">D5-Q2</a> · <a href="#D6-Q2">D6-Q2</a></p></div><div><a class="plain" href="#collaborate">Discuss feasibility</a></div></div></details><details class="dataset" id="source-EX" data-state="External"><summary><span class="code">EX</span><strong>Public reference data</strong><span class="state">External</span><span class="info">Published SCLC studies and repository records, including the GEO series linked below. The original custodians determine access and reuse.</span></summary><div class="further"><div><h3>Fields and checks</h3><p>Keep accession, release, organism, specimen, assay, treatment context, cell annotation and analysis version with each comparison.</p></div><div><h3>Interpretation limits</h3><p>Separate human samples from experimental models. Cohort references cannot substitute for an observation in an individual.</p></div><div><h3>Relevant investigations</h3><p><a href="#D1-Q4">D1-Q4</a> · <a href="#D2-Q4">D2-Q4</a> · <a href="#D3-Q1">D3-Q1</a> · <a href="#D3-Q2">D3-Q2</a> · <a href="#D3-Q3">D3-Q3</a> · <a href="#D3-Q4">D3-Q4</a> · <a href="#D4-Q1">D4-Q1</a> · <a href="#D4-Q2">D4-Q2</a> · <a href="#D4-Q4">D4-Q4</a> · <a href="#D5-Q1">D5-Q1</a> · <a href="#D5-Q2">D5-Q2</a> · <a href="#D5-Q4">D5-Q4</a> · <a href="#D6-Q4">D6-Q4</a> · <a href="#D9-Q1">D9-Q1</a> · <a href="#D9-Q4">D9-Q4</a> · <a href="#D10-Q3">D10-Q3</a> · <a href="#D10-Q4">D10-Q4</a></p></div><div><a class="plain" href="#references">See original repositories</a></div></div></details></div><p class="policy" id="references"><b>External sources</b> · NCBI Gene Expression Omnibus <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138474">GSE138474</a> and <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138267">GSE138267</a>. Check sample origin and use conditions with the repository.</p><p class="policy">These entries describe sources that could inform an investigation. Linking a source to a question does not mean that it contains the required measurement or that release is authorized. We do not add file counts across formats.</p><div class="actions"><a href="#access" class="btn">Discuss research access</a><a href="#matrix" class="plain">Return to the matrix</a></div></div></section>
+<section class="container space literature" id="reading">
+<div class="eyebrow">Selected literature</div>
+<h2>Where the evidence ends</h2>
+<div class="papers">
+<article><div class="by">Stewart et al. <em>Nature Cancer</em>, 2020</div>
+<h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7842382/">Single-cell analyses reveal increased intratumoral heterogeneity after the onset of therapy resistance in small-cell lung cancer</a></h3>
+<p>The researchers profiled circulating tumor cells from one person at three time points. At one point, they recovered just one cell. That observation motivates our question about low yield. It cannot establish how often a repeated comparison will succeed.</p>
+<div class="doi">Human observations and xenograft models<br>DOI <a href="https://doi.org/10.1038/s43018-019-0020-z">10.1038/s43018-019-0020-z</a></div></article>
+<article><div class="by">Chan et al. <em>Cancer Cell</em>, 2021</div>
+<h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8628860/">Signatures of plasticity, metastasis, and immunosuppression in an atlas of human small cell lung cancer</a></h3>
+<p>This human tissue atlas documents variation in tumor cells and their surrounding immune environments. It offers a reference for describing cell states. It cannot show how a particular person’s cancer changed over time.</p>
+<div class="doi">Human tissue atlas<br>DOI <a href="https://doi.org/10.1016/j.ccell.2021.09.008">10.1016/j.ccell.2021.09.008</a></div></article>
+</div><p class="policy">These are independent studies. The links lead to PubMed Central, where access may require browser verification. Citation does not imply affiliation or endorsement.</p>
+</section>
+<section id="access"><div class="container space contact"><div><div class="eyebrow">Research inquiries</div><h2>Discuss data access</h2>
+<p class="intro">This is an N-of-one research project. The public catalog describes sources, including some collection counts. <strong>It contains no underlying participant files.</strong> A description can still be sensitive when combined with information from elsewhere.</p>
+<ol class="pathways">
+<li><b>Public today</b>Read the <a href="#matrix">research questions</a>, methods and <a href="#data">catalog metadata</a>. The two CSV downloads contain the questions and catalog descriptions. A download does not grant rights to reuse underlying data.</li>
+<li><b>Proposed public release of selected datasets</b>A selected dataset could be made public alongside code, documentation or summaries. Each release would require review of the exact files, consent for public sharing, reuse rights and re-identification risk, followed by explicit authorization for public release. Copies made public may be impossible to recall.</li>
+<li><b>Proposed restricted release of selected datasets</b>A selected dataset could instead be shared with named recipients for a defined purpose. Each release would require separate review of consent, rights, privacy risks and institutional requirements, followed by authorization for those recipients. An agreement would specify the minimum fields, safeguards, retention, deletion and any further sharing.</li>
+</ol>
+<p>Neither release process is active on this page. An inquiry grants no access or license. A dataset may remain private after review.</p>
+<p>Research contact &nbsp; <a href="mailto:vk@evolveoncology.org">vk@evolveoncology.org</a></p></div><div class="requestbox"><h3>Prepare an email inquiry</h3><p class="caution"><strong>Please omit identifying details, medical information, files and credentials.</strong></p><p>Open a draft in your email app or copy the template. You decide whether to send it. This page does not submit or store requests.</p><div class="builder"><p>Choose only the topics you need. A checkbox does not indicate release or approval.</p><fieldset><legend>Sources to discuss</legend><div class="dataset-pick"><label><input type="checkbox" value="CL"><span>CL · Clinical documents</span></label><label><input type="checkbox" value="LB"><span>LB · Laboratory results</span></label><label><input type="checkbox" value="TX"><span>TX · Care and exposure timeline</span></label><label><input type="checkbox" value="IM"><span>IM · Imaging in DICOM</span></label><label><input type="checkbox" value="PN"><span>PN · Image exports in PNG</span></label><label><input type="checkbox" value="RP"><span>RP · Imaging reports</span></label><label><input type="checkbox" value="PA"><span>PA · Pathology and specimen history</span></label><label><input type="checkbox" value="TD"><span>TD · Tumor DNA profiles</span></label><label><input type="checkbox" value="TR"><span>TR · Bulk tumor RNA and markers</span></label><label><input type="checkbox" value="CF"><span>CF · Blood-based molecular profiles</span></label><label><input type="checkbox" value="OB"><span>OB · Function and participant priorities</span></label><label><input type="checkbox" value="EV"><span>EV · Evidence and analysis ledger</span></label></div></fieldset><label for="for-cluster">Related investigation</label><select id="for-cluster"><option value="">Multiple or undecided</option><option value="D1-Q1">D1-Q1 · Persistent DNA</option><option value="D1-Q2">D1-Q2 · TP53 &amp; RB1</option><option value="D1-Q3">D1-Q3 · Blood signal</option><option value="D1-Q4">D1-Q4 · Trial markers</option><option value="D1-Q5">D1-Q5 · Tissue reserve</option><option value="D2-Q1">D2-Q1 · Cell identity</option><option value="D2-Q2">D2-Q2 · Lineage switch</option><option value="D2-Q3">D2-Q3 · Marker change</option><option value="D2-Q4">D2-Q4 · Target choice</option><option value="D2-Q5">D2-Q5 · Test burden</option><option value="D3-Q1">D3-Q1 · Neural features</option><option value="D3-Q2">D3-Q2 · Nerve input</option><option value="D3-Q3">D3-Q3 · Early signal</option><option value="D3-Q4">D3-Q4 · Neural targets</option><option value="D3-Q5">D3-Q5 · Cognition</option><option value="D4-Q1">D4-Q1 · Energy use</option><option value="D4-Q2">D4-Q2 · Cell cooperation</option><option value="D4-Q3">D4-Q3 · Metabolic signs</option><option value="D4-Q4">D4-Q4 · Fuel reliance</option><option value="D4-Q5">D4-Q5 · Nutrition</option><option value="D5-Q1">D5-Q1 · Target display</option><option value="D5-Q2">D5-Q2 · Immune escape</option><option value="D5-Q3">D5-Q3 · Immune signal</option><option value="D5-Q4">D5-Q4 · Vaccine targets</option><option value="D5-Q5">D5-Q5 · Option overlap</option><option value="D6-Q1">D6-Q1 · Mixed response</option><option value="D6-Q2">D6-Q2 · Selection</option><option value="D6-Q3">D6-Q3 · Trend change</option><option value="D6-Q4">D6-Q4 · Growth pattern</option><option value="D6-Q5">D6-Q5 · Visit burden</option><option value="D7-Q1">D7-Q1 · Residual sites</option><option value="D7-Q2">D7-Q2 · Brain &amp; fluid</option><option value="D7-Q3">D7-Q3 · Site monitoring</option><option value="D7-Q4">D7-Q4 · Local options</option><option value="D7-Q5">D7-Q5 · Scan tolerance</option><option value="D8-Q1">D8-Q1 · Cycle recovery</option><option value="D8-Q2">D8-Q2 · Pulse history</option><option value="D8-Q3">D8-Q3 · Reserve loss</option><option value="D8-Q4">D8-Q4 · Symptom relief</option><option value="D8-Q5">D8-Q5 · Strength &amp; goals</option><option value="D9-Q1">D9-Q1 · Concordance</option><option value="D9-Q2">D9-Q2 · Discordance</option><option value="D9-Q3">D9-Q3 · Lead time</option><option value="D9-Q4">D9-Q4 · Signal value</option><option value="D9-Q5">D9-Q5 · Family workload</option><option value="D10-Q1">D10-Q1 · Plan review</option><option value="D10-Q2">D10-Q2 · Uneven effects</option><option value="D10-Q3">D10-Q3 · Referral timing</option><option value="D10-Q4">D10-Q4 · Next options</option><option value="D10-Q5">D10-Q5 · Patient choice</option></select><button type="button" id="reset-request" class="plain">Clear selections</button></div><details id="preview-request"><summary>View email template</summary><pre id="mailtext">Include your name, institution, project purpose, requested datasets, minimum fields, oversight, planned safeguards, retention and intended outputs.</pre></details><div class="mailbuttons"><a id="prepare" class="btn" href="mailto:vk@evolveoncology.org?subject=Research%20data%20inquiry">Open email draft</a><button class="plain" id="copy-request" type="button">Copy inquiry</button></div><output aria-live="polite" id="copy-status"></output><p><strong>Do not email patient information, records, images, samples or access credentials.</strong> To use webmail, copy the request and send it to vk@evolveoncology.org.</p></div></div></section>
+<section id="collaborate">
+<div class="container space contact">
+<div>
+<div class="eyebrow">Research partnerships</div><h2>Work with us</h2>
+<p>We welcome SCLC investigators, circulating tumor cell laboratories, pathologists, computational biologists and clinical pharmacologists. Tell us which question you would like to study and how your team would test it.</p>
+<p>Any project involving people or specimens would require appropriate consent, institutional review and treating-team coordination. Clinical decisions remain with the patient and treating team.</p>
+</div>
+<div class="person">
+<h3>VK Singh Vashisht</h3><p>Research Director, Evolve Oncology LLC<br><em>A Datura Labs company</em></p>
+<a class="btn" href="mailto:vk@evolveoncology.org?subject=Evolve%20Oncology%20research%20collaboration"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#letter"/></svg>vk@evolveoncology.org</a>
+<small>Research inquiries only. Please do not email medical records or identifying information.</small>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="container"><a href="#home" class="logo" aria-label="Evolve Oncology home"><svg aria-hidden="true" viewBox="0 0 52 52" aria-hidden="true"><use href="#mark"/></svg><span>Evolve Oncology<small>A Datura Labs company</small></span></a>
+<span>Research only. We do not provide medical care or advice.</span><a href="https://www.daturalabs.com">www.daturalabs.com</a></div></footer>
+<script>
+const axes = [
+ ["Persistence","What survives treatment?"],
+ ["Mechanism","Why does it survive?"],
+ ["Detection","How could we detect it earlier?"],
+ ["Vulnerability","What might make it vulnerable next?"],
+ ["Resilience","How can we preserve a person’s capacity to benefit?"]
+];
+const domains = [["Genetics","Genetics",[["Which genetic lineages remain detectable across treatment intervals?","Compare variant patterns in serial specimens with documented tumor content.","A low tumor fraction can make a lineage appear to disappear."],["How could changes in TP53 or RB1 function help explain persistence?","Compare variant coverage, copy number, expression and protein evidence from comparable tissue.","An unreported alteration and preserved protein function are different claims."],["Which variants could serve as reliable markers of a returning lineage?","Compare repeated measurements with assay detection limits and a normal reference.","A variant in blood-forming cells could be mistaken for a tumor signal."],["Which molecular markers could justify reviewing a trial’s eligibility criteria?","Compare the assay, specimen and alteration class with the exact protocol language and supporting evidence.","A biological hypothesis does not establish eligibility or predict benefit."],["Could existing molecular data answer the question while preserving tissue for care?","Review assay coverage, quality and remaining material with pathology.","Reanalysis cannot recover a region the original assay never measured."]]],["Cell states","Epigenetics & development",[["Which cell identities remain represented after treatment?","Compare coherent sets of cell-state markers across similar specimens.","The cells easiest to recover may dominate both samples."],["Did cells change state, or did a pre-existing population expand?","Look for cell states linked to stable lineage markers across time.","Expression alone cannot establish ancestry."],["Could a shift in gene regulation be detected before a change in cell proportions?","Compare prespecified regulatory signatures across repeated measurements.","A change in sample handling can mimic a new expression program."],["Does a persistent cell state share a dependency across independent models?","Compare state-specific functional studies with human expression data.","A marker of cell identity may have no functional role in survival."],["Which cell-state question could be answered with the least additional burden?","Compare the information available from existing material with the demands of new collection.","A smaller sample may miss uncommon states."]]],["Neuroscience","Neuroscience",[["Do surviving cells retain a consistent pattern of neural gene expression?","Compare neural signatures within confirmed tumor cells across time.","Adjacent neural tissue could contribute RNA to the sample."],["Could signals from nearby nerves explain a survival pattern?","Compare spatial observations with independent functional studies of nerve–tumor interactions.","Proximity cannot establish signaling or its direction."],["Which changes in neural activity could be distinguished from changes in cell identity?","Look for matched functional measurements and cell-state profiles.","Ion-channel transcripts alone cannot establish electrical activity."],["Which neural interactions merit independent functional testing?","Look for a reproducible effect across models with different neural environments.","A dependency in one model might reflect its artificial environment."],["How can the research capture effects on cognition and daily function with minimal burden?","Use patient-prioritized measures alongside existing clinical assessments where permitted.","Ability to complete a questionnaire can change with fatigue."]]],["Metabolism","Metabolism",[["Which energy-use programs are detectable in persistent cell populations?","Compare metabolic gene sets with independent protein or metabolite evidence.","RNA abundance alone cannot measure metabolic flux."],["Could neighboring cells provide resources that support persistence?","Compare spatial cell relationships with evidence of metabolite exchange.","Both cell types may be responding to the same local conditions."],["Could a metabolic signal precede a change in conventional measures?","Compare prespecified signals against later observations on a common timeline.","Nutrition, inflammation and collection timing can change the same signals."],["Which metabolic dependencies appear selective for persistent tumor cells?","Contrast functional findings in tumor models and relevant normal cells.","Alternative nutrients may compensate for a proposed dependency."],["How might nutrition and physical reserve affect the interpretation of a metabolic change?","Read nutritional assessments and functional observations alongside molecular measurements.","A whole-body change may be misattributed to tumor biology."]]],["Immunology","Immunology",[["Which tumor cell populations remain visible to the immune system?","Compare tumor antigen presentation and immune recognition measures where available.","An antigen transcript does not prove that a cell displays it."],["Could immune exclusion explain persistence in a particular region?","Compare spatial immune-cell distributions with tumor-cell states.","A small biopsy may omit the tumor boundary."],["Do changes in immune cell populations precede a reproducible tumor signal?","Compare matched serial immune profiles and independent tumor measurements.","Infection and supportive care may also alter immune populations."],["Which candidate vaccine targets have evidence beyond tumor RNA expression?","Compare tumor specificity, antigen presentation, immune recognition and normal tissue evidence.","Expression alone cannot establish recognition, safety or feasibility."],["How could immune status and study requirements affect later options?","Compare clinical assessments and study restrictions with timing and the participant’s priorities.","An early eligibility estimate can become outdated."]]],["Evolution & ecology","Evolution & ecology",[["Do different sites follow different trajectories over the same interval?","Track the same sites across comparable studies and reconcile the report with later interpretations.","One summary of overall response can conceal variation between sites."],["Can we distinguish selection of a pre-existing population from a shift in cell state?","Compare longitudinal expression profiles with independent lineage evidence.","Two expression profiles alone cannot establish how a population arose."],["Can a shift in circulating tumor cell states be distinguished from a change in cell recovery?","Compare single-cell RNA profiles from at least two blood collections. Record all attempted collections, cell yields and confidence in tumor identity.","A low-yield sample can hide a population that is still present. The comparison may be inconclusive."],["Could different patterns of growth point to a vulnerability worth testing?","Compare site-level trajectories with functional evidence from independent models.","Uneven sampling or imaging technique can create an apparent difference in growth."],["How can sampling capture meaningful change without displacing care or recovery?","Compare the likely information gained at each proposed time point with the burden the participant accepts.","More frequent sampling may repeat the same measurement without adding insight."]]],["Spatial biology","Spatial biology & biophysics",[["Where does disease remain detectable on comparable observations?","Follow individual sites across studies with documented technique, comparison scans and anatomical references.","Two reports may describe the same site differently or use different comparison studies."],["What might explain disagreement between brain imaging and fluid-based observations?","Separate anatomical compartments, imaging reads and each fluid assay. Align collection timing and record quality limits.","Different methods can measure different biological features. A single summary can erase that distinction."],["Where would a blood-based measurement be least representative of disease?","Compare compartment-specific observations with contemporaneous blood measurements.","Sites may release different amounts of material into circulation."],["Which spatial findings would warrant a question about local approaches?","Compare the extent, distribution and uncertainty of the findings with independent specialist interpretation.","An apparent boundary in a sampled region may not represent the full extent."],["Could prior imaging answer a question without another burdensome examination?","Review image quality and comparability alongside scan tolerance and participant priorities.","Existing images may lack the coverage or resolution the question requires."]]],["Host resilience","Host resilience",[["How does physical recovery vary between treatment intervals?","Align measures of daily function and laboratory trends with documented exposure and recovery intervals.","The easiest days to measure may be the least representative."],["What might explain a repeated change in resting pulse over time?","Review the measurement setting, activity, timing, exposures and documented clinical context together.","A pulse measured after exertion may be mistaken for a resting value."],["Which early signs of reduced reserve matter most to the person participating?","Compare patient-prioritized changes with dated clinical observations.","A missing observation on a difficult day can make recovery look smoother than it was."],["Which symptom changes might indicate a meaningful opportunity to improve daily function?","Compare the participant’s priorities with repeated measures of comfort and activity across time.","A change that follows an intervention can have other explanations."],["What would make participation too burdensome to continue?","Agree on priorities for rest, mobility, time at home and the freedom to pause or withdraw.","Priorities can change. Earlier consent cannot substitute for a current conversation."]]],["Computation","Computational engineering",[["Which findings agree across genuinely independent sources or analyses?","Trace findings back to original measurements. Compare annotations across references and retain unclassified cells.","Separate summaries, algorithms or reviewers may all depend on the same original observation."],["Can a conflict be explained by a source, assay or processing difference?","Compare source versions, specimen identity, coverage, processing batches, platforms and controls.","When time and batch always coincide, their effects may be inseparable."],["Does a prespecified signal predict a later observation in data withheld from the analysis?","Freeze the definition before reviewing the next measurement and compare it with a simple baseline.","Building the signal after seeing the outcome inflates apparent accuracy."],["Which candidate dependencies remain credible under different model assumptions?","Vary assumptions and seek independent biological evidence for the strongest candidates.","Agreement among models is insufficient to establish biological validity."],["Which tasks can be removed while preserving information important to the family?","Compare the information lost by omitting a task with its reported time and burden.","A workflow can look efficient while leaving unmeasured work to a caregiver."]]],["Clinical translation","Clinical translation",[["Which persistent findings belong in the next clinical review?","Check the measurement, clinical relevance and timing against the documented plan with the treating team.","An exploratory measure may have no validated clinical counterpart."],["Why might the same exposure be associated with different changes across sites?","Compare site-level evidence with timing and human observations relevant to each proposed mechanism.","A temporal association alone cannot explain unequal responses."],["Could an earlier signal provide useful time for a referral discussion?","Compare assay turnaround, review dates, current protocol requirements and referral windows.","Earlier detection alone does not establish useful lead time or benefit."],["What would move a potential vulnerability from a laboratory hypothesis to a credible clinical question?","Assess human evidence, achievable exposure, safety and relevant trial requirements with clinicians.","Evidence from another cancer type may not transfer."],["How can research preserve future care options and trial eligibility?","Ask the treating team and participant to review scheduling, tissue use and competing study requirements.","A research request could consume material needed for a later decision."]]]];
+
+/* Decorative stipple drawing. No observations or source images. */
+function drawArt(){
+const canvas=document.querySelector('#art'),c=canvas.getContext('2d');
+if(!c)return;
+const PI=Math.PI,T=2*PI,cos=Math.cos,sin=Math.sin,sq=Math.sqrt;
+let s=1771;
+function rand(){s=(Math.imul(1664525,s)+1013904223)>>>0;return s/4294967296}
+const jitter=()=>rand()+rand()+rand()-1.5;
+canvas.width=1610;canvas.height=1400;c.scale(2,2);
+const jade=['#063d42','#0d5459','#0f6c71','#299490','#4ebab4','#b1e6d5'], verm=['#762f29','#b94123','#d15834','#ee7a49','#ffab75','#fbd6a7'];
+function fade(x,y,r,a,b){let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)}
+function dot(x,y,r){c.beginPath();c.arc(x,y,r,0,T);c.fill()}
+function body(x,y,R,P,F,turn=0,opacity=1,flatten=1){
+ c.save();c.translate(x,y);c.rotate(turn);c.scale(R,R*flatten);
+ function outline(t,z){
+ return 1+.064*sin(3*t+F+z*.85)+.048*cos(t*5+F*3-z*.75)+.024*sin(t*8-F+z*2)+.015*sin(t*11+z)+.012*cos(17*t+F*3)+.009*cos(28*t+z*5)+.006*sin(39*t+F-z*3)
+ }
+ function path(frac){
+ c.beginPath();
+ for(let i=0;i<=500;i++){let t=T*i/500,r=outline(t,0)*frac;c.lineTo(r*cos(t),r*sin(t))}
+ c.closePath()
+ }
+ c.globalAlpha=opacity*.78;
+ const wash=c.createRadialGradient(-.22,-.44,.05,0,0,1.1);
+ wash.addColorStop(0,'#f7fffb');wash.addColorStop(.66,P[5]);wash.addColorStop(.91,P[4]);wash.addColorStop(1,P[2]);path(1);c.fillStyle=wash;c.fill();
+ c.lineWidth=.47/R;
+ for(let k=0;k<150;k++){
+ let z=k/149,start=rand()*T,len=.1+rand()*5.7;
+ c.globalAlpha=opacity*(.13+.21*rand());c.strokeStyle=P[k%5];c.beginPath();
+ for(let t=start;t<=start+len;t+=.009){
+ const f=outline(t,z)*(.84+.23*z+.021*sin(t*9+z*22)+.011*cos(t*23+z*9))+.004*jitter();
+ c.lineTo(f*cos(t),f*sin(t))
+ }c.stroke()
+ }
+ const N=Math.ceil(R*R*1.45+R*25);
+ for(let i=0;i<N;i++){
+ let t=rand()*T,z=rand()*2-1,r=sq(1-z*z),x=r*cos(t),y=r*sin(t);
+ let u=sin(x*15+z*6+sin(y*11))+cos(y*18-x*8-z*7+cos(x*8))+sin(z*19+y*4+sin(x*9));
+ let d=outline(t,z)*(.986+jitter()*.037+.017*u),shade=.45-x*.25-y*.34+z*.19+u*.096+jitter()*.32;
+ c.fillStyle=P[Math.max(0,Math.min(5,Math.floor(5*shade+.28)))];
+ c.globalAlpha=opacity*(.32+.56*rand());
+ dot(d*x,d*y, (.16+Math.pow(rand(),2)*1.17)*Math.pow(R/175,.5)/R);
+ }
+ for(let k=0;k<370;k++){
+ let rad=.52+rand()*.51,angle=rand()*T,len=rand()*.24+.016,phase=rand()*T;
+ c.beginPath();c.lineWidth=(.3+.42*rand())/R;c.strokeStyle=P[Math.floor(rand()*6)];c.globalAlpha=opacity*.45;
+ for(let i=0;i<32;i++){
+ let t=angle+i*len/32,r=(rad+.012*sin(phase+t*40))*outline(t,.1);
+ c.lineTo(r*cos(t),r*sin(t))
+ }c.stroke()
+ }
+ for(let j=0;j<Math.ceil(R*1.3);j++){
+ let t=rand()*T,r=sq(rand())*.91*outline(t,0),x=r*cos(t),y=r*sin(t),q=.005+.017*rand()**3;
+ c.globalAlpha=.42*opacity;c.fillStyle=P[1];dot(x,y,q);
+ c.globalAlpha=.75*opacity;c.fillStyle='#f2ffef';dot(x-.002,y-.003,q*.61)
+ }
+ c.restore()
+}
+function core(x,y,R,P,phase,opacity=1){
+ c.save();c.translate(x,y);c.rotate(phase);c.scale(R,.88*R);
+ fade(.1,.15,1.1,P[0]+'aa',P[1]+'00'); 
+ let N=Math.ceil(1.65*R*R+530);
+ for(let i=0;i<N;i++){
+ let t=rand()*T,r=Math.sqrt(rand()),z=sq(1-r*r);
+ let f=r*(1+.097*sin(t*3+phase)+.06*sin(t*6+.3)+.034*cos(t*13)+.047*jitter()),x=f*cos(t),y=f*sin(t);
+ let g=.65+.15*sin(x*18+cos(y*9))+sin(y*19+x*17)*.11+.5*z-.3*x+jitter()*.4;
+ c.globalAlpha=opacity*(.53+rand()*.46);c.fillStyle=P[Math.max(0,Math.min(5,Math.floor(g*4-1.45)))];dot(x,y,(.34+rand()*.95)*Math.pow(R/76,.4)/R)
+ }c.restore()
+}
+fade(441,353,334,'#afdbd878','#b0dbd300');
+for(let i=0;i<5400;i++){
+ let t=rand()*T,r=238+108*jitter()+53*sin(3*t+.8),x=407+1.14*r*cos(t),y=339+r*sin(t);
+ c.fillStyle=rand()<.91?jade[Math.floor(rand()*5)]:verm[3];c.globalAlpha=.16+.48*rand();dot(x,y,.2+rand()**6*1.65)
+}
+c.globalAlpha=1;
+body(614,181,113,jade,5.9,.38,.69,.96);core(644,159,43,jade,1,.79);
+body(222,487,116,jade,.9,-.6,.91,.96);core(198,514,52,jade,2.9);
+body(397,321,201,jade,3.6,.42,1,.96);core(403,315,100,jade,.67);core(417,313,72,verm,1.3);
+body(621,449,104,jade,1.55,1.31,.93,.93);core(639,462,46,jade,-.3);
+body(195,161,55,jade,.9,1.3,.8,.89);core(207,154,21,verm,1.75,.9);
+body(469,568,34,verm,1,.75,.81);core(472,563,12,verm,2);
+for(let j=0;j<28;j++){
+ let t=T*rand(),r=271+rand()*61,x=411+r*cos(t)*1.05,y=329+r*sin(t)*.89;
+ let v=3+rand()**3*10;
+ if((x-612)**2+(y-188)**2<125**2||(x-200)**2+(y-500)**2<140**2)continue;
+ c.globalAlpha=.25+rand()*.55;c.fillStyle=rand()<.42?verm[3]:jade[3];dot(x,y,v);c.fillStyle='#f1fcf8';dot(x-.22*v,y-.22*v,v*.6);
+}c.globalAlpha=1;
+}
+
+const topics=[["Persistent DNA","TD CF TX","A signal reappears across comparable samples after accounting for coverage and tumor content."],["TP53 & RB1","TD TR PA","Independent evidence at DNA and protein levels changes the assessment of pathway function."],["Blood signal","CF TD LB","A repeat signal agrees with an independent tumor measurement above the assay’s detection limit."],["Trial markers","TD TR EX","An active protocol specifies a matching assay and independent biological evidence supports the marker."],["Tissue reserve","PA TD TR","Pathology confirms the question can be answered from an existing result without using more material."],["Cell identity","TR SC AT","The same state recurs under more than one defensible annotation method."],["Lineage switch","TD SC AT","Independent lineage markers connect observations that appear to represent different states."],["Marker change","SC TR TX","A shift persists after controlling for preparation, cell recovery and batch."],["Target choice","TR AT EX","An independent functional study changes the priority of a state-associated target."],["Test burden","OB PA CL","The participant values the information and a review identifies a lower-burden way to obtain it."],["Neural features","TR SC EX","Neural expression remains after excluding non-tumor cells and ambiguous assignments."],["Nerve input","PA AT EX","An independent functional study distinguishes nerve signaling from simple proximity."],["Early signal","TR SC EX","A functional readout corroborates the proposed neural signal over time."],["Neural targets","AT EX","A result reproduces across biologically distinct models with appropriate controls."],["Cognition","OB CL TX","A repeated measure matches a change the participant considers meaningful."],["Energy use","TR SC EX","An independent metabolic measurement supports or contradicts the RNA signature."],["Cell cooperation","AT EX","An independent study can distinguish exchange between cells from a shared environment."],["Metabolic signs","LB TX OB","A prespecified change recurs under comparable conditions before an independent observation."],["Fuel reliance","TR EX","The dependence remains detectable across nutrient conditions and against normal-cell comparisons."],["Nutrition","OB LB CL","A change tracks the person’s intake and recovery more closely than the tumor measurement."],["Target display","TR PA EX","A separate assay establishes whether the candidate is actually presented to immune cells."],["Immune escape","AT PA EX","Additional regions reproduce the spatial pattern after accounting for missing tissue boundaries."],["Immune signal","LB TX SC","The association persists after recording concurrent illness and supportive care."],["Vaccine targets","TD TR EX","Independent presentation and recognition evidence supports prioritizing an antigen for review."],["Option overlap","CL TX OB","An eligibility restriction or a change in the participant’s priorities alters feasibility."],["Mixed response","IM RP TX","Comparable images show reproducibly different trajectories across sites."],["Selection","TD SC AT","Lineage information distinguishes expansion of an existing group from a state change."],["Trend change","SC CF TX","The shift survives sensitivity checks for failed collections, uncertain labels and cell yield."],["Growth pattern","IM RP EX","The same pattern recurs on comparable studies and an independent model tests the proposed trade-off."],["Visit burden","OB CL TX","A proposed time point changes an interpretation enough to matter to the participant."],["Residual sites","IM RP PA","The same location can be followed using a comparable technique and a documented prior study."],["Brain & fluid","IM RP CL","Expert review reconciles anatomical location, specimen source and what each method measures."],["Site monitoring","IM RP CF","A new comparable regional observation changes how much weight a blood signal deserves."],["Local options","IM RP PA","Independent review clarifies whether a finding is spatially limited and merits a clinical discussion."],["Scan tolerance","IM OB CL","Existing images answer the question, or the participant’s preference changes the value of more imaging."],["Cycle recovery","LB TX OB","A recovery pattern recurs across comparable intervals and aligns with daily function."],["Pulse history","LB CL TX","The trend persists in comparable settings after considering activity, timing and concurrent events."],["Reserve loss","OB LB CL","A change in daily function is confirmed independently or explained by missing observations."],["Symptom relief","OB TX CL","A repeat observation separates a meaningful change in comfort from changes in reporting."],["Strength & goals","OB CL","The participant’s goals or acceptable burden change, even if biological measures remain stable."],["Concordance","EV SC EX","The finding survives an independent analysis that does not reuse the same labels."],["Discordance","EV TD TR","A shared identifier, assay difference or batch pattern explains the apparent conflict."],["Lead time","EV IM LB","A frozen prediction anticipates a later observation more usefully than a simple baseline."],["Signal value","EV EX","Independent biological evidence changes the ranking after assumptions are varied."],["Family workload","EV OB","Removing a task preserves the important signals and reduces the work the family reports."],["Plan review","CL TX EV","Clinicians verify that the measurement and its timing can inform a real decision."],["Uneven effects","TX IM RP","A review accounts for exposure and measurement differences across sites before favoring a mechanism."],["Referral timing","CL EV EX","A verified study window and turnaround estimate identify when a referral question becomes useful."],["Next options","TD EX CL","Human evidence, eligibility and safety review change the priority of a clinical question."],["Patient choice","OB CL PA","The participant chooses to pause, redirect or decline a proposed investigation."]];
+const sourceNames={"CL":"Clinical documents","LB":"Laboratory results","TX":"Care and exposure timeline","IM":"Imaging in DICOM","PN":"Image exports in PNG","RP":"Imaging reports","SP":"Multipart archives","PA":"Pathology and specimen history","TD":"Tumor DNA profiles","TR":"Bulk tumor RNA and markers","CF":"Blood-based molecular profiles","OB":"Function and participant priorities","EV":"Evidence and analysis ledger","SC":"Serial single-cell RNA","AT":"Archived tissue reference","EX":"Public reference data"};
+const el = id => document.getElementById(id);
+const menu = document.querySelector('.menu'), nav = el('site-nav');
+function toggleMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+  menu.textContent = open ? 'Close' : 'Menu';
+}
+menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
+nav.addEventListener('click', () => toggleMenu(false));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && nav.classList.contains('open')) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+function closeOutside(e) {
+  if (nav.classList.contains('open') && !e.target.closest('header')) toggleMenu(false);
+}
+document.addEventListener('click', closeOutside);
+document.addEventListener('focusin', closeOutside);
+
+const add = (p,tag,body) => {
+  const n = document.createElement(tag);
+  if (body !== undefined) n.textContent = body;
+  p.append(n);
+  return n;
+};
+const formatID = i => 'D' + (Math.floor(i/5)+1) + '-Q' + (i%5+1);
+const clusterPattern = /^#D(10|[1-9])-Q([1-5])$/i;
+const narrow = window.matchMedia('(max-width:1000px)');
+const cells=[],rows=[],cols=[];
+let selected=27;
+const head=add(add(el('grid'),'thead'),'tr');
+add(head,'th','Dimension').scope='col';
+axes.forEach(([label,prompt],i) => {
+  const col=add(head,'th');
+  col.scope='col';
+  col.title=prompt;
+  col.setAttribute('aria-label','Q'+(i+1)+' '+label+'. '+prompt);
+  cols.push(col);
+  add(col,'b','Q'+(i+1));add(col,'span',label).className='cap';
+});
+const tbody=add(el('grid'),'tbody');
+domains.forEach(([short,name,entries],d) => {
+  const row=add(tbody,'tr'), label=add(row,'th');
+  rows.push(label);
+  label.scope='row';label.title=name;label.setAttribute('aria-label','D'+(d+1)+' '+name);
+  add(label,'small','D'+(d+1));label.append(short);
+  entries.forEach(([question],q) => {
+    const b=add(add(row,'td'),'button'), i=d*5+q;
+    b.type='button';b.title=question;
+    add(b,'span',topics[i][0]).className='full-label';
+    b.dataset.code=(d+1)+'.'+(q+1);
+    b.setAttribute('aria-label',formatID(i)+' '+topics[i][0]+'. '+name+' — '+axes[q][0]+'. '+question);
+    b.setAttribute('aria-controls','detail');cells.push(b);
+    b.addEventListener('click', () => {
+      choose(i,true);
+      if(narrow.matches) visitDetail();
+    });
+    b.addEventListener('keydown',e => {
+      if(e.altKey||e.metaKey||e.shiftKey)return;
+      const dest = {
+        ArrowLeft:d*5+(q+4)%5,ArrowRight:d*5+(q+1)%5,
+        ArrowUp:((d+9)%10)*5+q,ArrowDown:((d+1)%10)*5+q,
+        Home:e.ctrlKey?0:d*5,End:e.ctrlKey?49:d*5+4
+      }[e.key];
+      if(!Number.isInteger(dest))return;
+      e.preventDefault();
+      choose(dest,true);
+      cells[dest].focus();
+    });
+  });
+});
+const smallMatrix=window.matchMedia('(max-width:710px)');
+const dimension=el('dimension');
+const mobileGroup=el('mobile-options');
+const mobileButtons=[];
+domains.forEach((d,i)=> {
+  const o=add(dimension,'option','D'+(i+1)+' · '+d[1]);
+  o.value=String(i);
+});
+dimension.addEventListener('change',()=>choose(Number(dimension.value)*5+selected%5,true));
+axes.forEach((axis,q)=>{
+  const b=add(mobileGroup,'button');
+  b.type='button';
+  b.setAttribute('aria-controls','detail');
+  add(b,'span','Q'+(q+1)).className='axis-badge';
+  const copy=add(b,'span');
+  add(copy,'span',axis[0]).className='tile-sub';
+  const topic=add(copy,'b');
+  const mark=add(b,'span','→');mark.setAttribute('aria-hidden','true');
+  mobileButtons.push({b,topic,mark});
+  b.addEventListener('click',()=>{
+    choose(Math.floor(selected/5)*5+q,true);
+    visitDetail();
+  });
+  b.addEventListener('keydown',e=>{
+    if(e.altKey||e.metaKey||e.shiftKey)return;
+    const d=Math.floor(selected/5);
+    const dest={
+      ArrowUp:d*5+(q+4)%5,ArrowDown:d*5+(q+1)%5,
+      ArrowLeft:((d+9)%10)*5+q,ArrowRight:((d+1)%10)*5+q,
+      Home:e.ctrlKey?0:d*5,End:e.ctrlKey?49:d*5+4
+    }[e.key];
+    if(!Number.isInteger(dest))return;
+    e.preventDefault();
+    choose(dest,true);
+    mobileButtons[dest%5].b.focus();
+  });
+});
+function updateSmallMatrix(d,q){
+  dimension.value=String(d);
+  mobileButtons.forEach(({b,topic,mark},j)=>{
+    const i=d*5+j;
+    topic.textContent=topics[i][0];
+    mark.textContent=j===q?'✓':'→';
+    b.setAttribute('aria-pressed',String(j===q));
+    b.setAttribute('aria-label',formatID(i)+' · '+axes[j][0]+' · '+topics[i][0]+'. '+domains[d][2][j][0]);
+    b.tabIndex=j===q?0:-1;
+  });
+}
+function visitDetail() {
+  el('question').focus({preventScroll:true});
+  el('detail').scrollIntoView({block:'start'});
+}
+function choose(i,writeHash) {
+  selected=(i+50)%50;
+  const d=Math.floor(selected/5),q=selected%5;
+  const code=formatID(selected);
+  updateSmallMatrix(d,q);
+  cells.forEach((c,n) => {
+    c.setAttribute('aria-pressed',String(n===selected));
+    c.tabIndex=n===selected?0:-1;
+  });
+  rows.forEach((e,n)=>e.classList.toggle('active',d===n));
+  cols.forEach((e,n)=>e.classList.toggle('active',q===n));
+  el('tag').textContent='D'+(d+1)+'  /  Q'+(q+1)+'  /  '+domains[d][1];
+  el('frame').textContent=axes[q][1];
+  const [question,method,caution]=domains[d][2][q];
+  el('question').textContent=question;el('measure').textContent=method;el('limit').textContent=caution;
+  el('index').textContent=(selected+1)+' of 50';
+  el('recheck').textContent=topics[selected][2];
+  el('crosslinks').replaceChildren();
+  topics[selected][1].split(' ').forEach(id=>{
+    const a=add(el('crosslinks'),'a',id+' · '+sourceNames[id]);a.href='#source-'+id;
+  });
+  el('permalink').href='#'+code;
+  el('permalink').textContent='Link to '+code;
+  el('request-topic').textContent='Ask about '+code;
+  el('selection-status').textContent=code+' · '+topics[selected][0]+'. '+question;
+  if(writeHash && location.hash!=='#'+code){
+    try { history.replaceState(null,'','#'+code); }
+    catch { location.hash=code; }
+  }
+}
+function pageBy(delta){
+  choose(selected+delta,true);
+  visitDetail();
+}
+el('prev').onclick=()=>pageBy(-1);
+el('next').onclick=()=>pageBy(1);
+el('return-grid').onclick=()=>{const target=smallMatrix.matches?mobileButtons[selected%5].b:cells[selected];target.focus();target.scrollIntoView({block:'center'})};
+function readQuestionLink(){
+  const m=clusterPattern.exec(location.hash);
+  if(!m)return;
+  choose((Number(m[1])-1)*5+Number(m[2])-1,false);
+  visitDetail();
+}
+// Static entries are real fragment targets without scripting.
+// With scripting, the same URL opens the shared comparison panel instead.
+document.querySelectorAll('.entry[id]').forEach(row=>row.removeAttribute('id'));
+el('questions-list').open=location.hash==='#questions-list';
+function showList(){
+  el('questions-list').open=true;
+  el('find').focus({preventScroll:true});
+  el('questions-list').scrollIntoView({block:'start'});
+}
+function searchQuestions(){
+  const words=el('find').value.trim().toLowerCase()
+    .replace(/d(\d+)[. -]q([1-5])\b/g,'d$1-q$2')
+    .replace(/^(\d{1,2})\.([1-5])$/,'d$1-q$2').split(/\s+/).filter(Boolean);
+  let count=0;
+  document.querySelectorAll('.group').forEach(g=>{
+    let n=0;
+    g.querySelectorAll('.entry').forEach(row=>{
+      const hay=(g.querySelector('h3').textContent+' '+Array.from(row.querySelectorAll('a, strong, h4, p'),x=>x.textContent).join(' ')).toLowerCase();
+      const codes=Array.from(row.querySelectorAll('a[href^="#source-"]'),l=>l.hash.slice(8).toLowerCase());
+      row.hidden=!words.every(w=>Object.prototype.hasOwnProperty.call(sourceNames,w.toUpperCase())?codes.includes(w):hay.includes(w));
+      if(!row.hidden)n++;
+    });
+    g.hidden=n===0;count+=n;
+  });
+  el('matches').textContent=count?count+' of 50':'No matches. Clear search or use fewer words.';
+}
+el('find').oninput=searchQuestions;
+el('reset-find').onclick=()=>{el('find').value='';searchQuestions();el('find').focus()};
+const datasets=Array.from(document.querySelectorAll('.dataset')), picks=Array.from(document.querySelectorAll('.dataset-pick input'));
+function applyFilter(type){
+  document.querySelectorAll('[data-kind]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===type)));
+  datasets.forEach(d=>d.hidden=type!=='All'&&d.dataset.state!==type);
+  el('inventory-status').textContent='Showing '+datasets.filter(d=>!d.hidden).length+' of '+datasets.length+' entries'+(type==='All'?'.':' · '+type);
+  updateExpand();
+}
+function updateExpand(){
+  el('expand').textContent=datasets.every(d=>d.hidden||d.open)?'Collapse visible entries':'Expand visible entries';
+}
+document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>applyFilter(b.dataset.kind));
+datasets.forEach(d=>d.ontoggle=updateExpand);
+el('expand').onclick=()=>{
+  const open=datasets.some(d=>!d.hidden&&!d.open);
+  datasets.forEach(d=>{if(!d.hidden)d.open=open});updateExpand();
+};
+function inventoryLink(){
+  if(!/^#source-[A-Z]{2}$/.test(location.hash))return;
+  const d=el(location.hash.slice(1));if(!d)return;
+  if(d.hidden)applyFilter('All');
+  d.open=true;
+  d.querySelector('summary').focus({preventScroll:true});
+  d.scrollIntoView({block:'start'});
+}
+function followLocation(){
+  if(clusterPattern.test(location.hash))readQuestionLink();
+  else if(location.hash==='#questions-list')showList();
+  else inventoryLink();
+}
+window.addEventListener('hashchange',followLocation);
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  if(a.hash===location.hash && (clusterPattern.test(a.hash)||a.hash.startsWith('#source-')||a.hash==='#questions-list')){
+    e.preventDefault();followLocation();
+  }
+});
+choose(selected,false);
+applyFilter('All');
+searchQuestions();
+
+const requestSubject='Research data inquiry';
+function buildRequest(){
+ const items=picks.filter(x=>x.checked).map(x=>x.nextElementSibling.textContent);
+ const focus=el('for-cluster').selectedOptions[0].textContent;
+ const body=['Dear Evolve Oncology research team,','','I would like to discuss research feasibility and the proposed access process.','Investigation: '+focus,'Sources: '+(items.join(', ')||'To be specified'),'','Name, role, institution and institutional email:','Project purpose and analysis plan:','Minimum fields, time points and format needed:','Named collaborators and proposed access duration:','Ethics review and consent requirements:','Security, retention and deletion plan:','Expected outputs and publication plans:','','Initial inquiry only. Please omit patient information and attachments.'].join('\r\n');
+ el('mailtext').textContent=body;
+ el('prepare').href='mailto:vk@evolveoncology.org?subject='+encodeURIComponent(requestSubject)+'&body='+encodeURIComponent(body);
+ el('copy-status').textContent=''
+}
+el('reset-request').onclick=()=>{
+  picks.forEach(p=>p.checked=false);
+  el('for-cluster').selectedIndex=0;
+  buildRequest();
+  el('copy-status').textContent='Selections cleared.';
+};
+picks.forEach(p=>p.onchange=buildRequest);el('for-cluster').onchange=buildRequest;
+document.querySelectorAll('[data-pick]').forEach(a=>a.onclick=()=>{picks.find(p=>p.value===a.dataset.pick).checked=true;buildRequest()});
+el('request-topic').onclick=()=>{el('for-cluster').value=formatID(selected);buildRequest()};
+el('copy-request').onclick=async()=>{
+ try{await navigator.clipboard.writeText('To: vk@evolveoncology.org\nSubject: '+requestSubject+'\n\n'+el('mailtext').textContent);el('copy-status').textContent='Inquiry copied. Paste it into your email app.'}
+ catch{el('preview-request').open=true;const r=document.createRange();r.selectNodeContents(el('mailtext'));const selection=window.getSelection();if(selection){selection.removeAllRanges();selection.addRange(r);}el('copy-status').textContent='Select and copy the template above.'}
+};
+buildRequest();
+
+el('print').onclick=()=>window.print();
+followLocation();
+drawArt();
+
+</script>
+</body>
+</html>

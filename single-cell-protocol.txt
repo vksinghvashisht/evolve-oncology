@@ -1,0 +1,48 @@
+EVOLVE ONCOLOGY    /    A Datura Labs company
+01    LONGITUDINAL SINGLE-CELL ONCOLOGY
+Proposed feasibility protocol    /    Draft 1    /    19 December 2026
+
+Question
+Can two or more collections from the same person support a comparison of
+circulating tumor cell states over time in small-cell lung cancer?
+
+First review
+We invite an institutional feasibility assessment using published methods
+and aggregate laboratory experience. No samples, individual records,
+recruitment or new collections are requested. This draft is for discussion.
+
+Evidence to request
+1. Report the number of attempted collections and participant pairs,
+   including failures. Define usable RNA, recovery and cell identity before
+   comparing estimates. Separate participant-level from sample-level yield.
+2. Describe how collection, handling, previous therapy and classification
+   could change the apparent mix of cells. Identify incomparable time points.
+3. Explain how reviewers could distinguish biological change from dropout,
+   changes in recovery and differences between tissue and blood.
+4. Describe alternatives that would reduce participant burden or preserve
+   tissue. Outline costs, turnaround and access to interpretable outputs.
+
+What would change our view
+An independent account of repeat recovery and a robust comparison across
+reasonable quality thresholds would support more planning. If failures
+are uncounted, comparability is uncertain or burden is excessive, report
+that limit. An infeasibility finding is a useful result.
+
+Deliverable
+A dated feasibility memorandum with denominators, assumptions, unresolved
+risks, references and conditions for proceeding, revising or stopping.
+A single observation cannot establish causation.
+
+Next decision
+Any work involving people, material or private data would require separate
+permissions, consent, institutional review and treating-team coordination.
+This document describes a proposed research review only.
+
+Basis for this draft
+Evolve Oncology’s public N-of-one single-cell feasibility brief, the SC
+and AT catalog descriptions, and the questions linked in the brief.
+The proposed review steps are editorial specifications for discussion.
+They carry no claim of laboratory validation or authorization.
+
+Research contact    vk@evolveoncology.org
+Please send no identifying information, records or samples.
