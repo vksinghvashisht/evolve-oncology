@@ -275,6 +275,8 @@ nav a{white-space:nowrap}
 .program-actions{flex-direction:column;align-items:flex-start;margin-top:1.55rem;gap:.95rem}
 .program-body .reason p{font-size:1.01rem}
 .program .reason .related{font-size:.93rem;margin-top:1.1rem}
+.usecases{margin:.4rem 0 1.4rem;padding-left:1.6rem}.usecases li{margin:.45rem 0;font-size:1.01rem;line-height:1.5}.usecases li::marker{color:var(--teal);font-variant-numeric:tabular-nums}
+.workorders{list-style:none;margin:.5rem 0 1.2rem;padding:0;border-top:1px solid var(--line)}.workorders li{display:grid;grid-template-columns:4.2rem 1fr;gap:.8rem;padding:.6rem 0;border-bottom:1px solid var(--line);font-size:1.01rem}.workorders span{color:var(--rust);font-weight:650;letter-spacing:.06em;font-variant-numeric:tabular-nums}
 .prog-path{padding:.85rem 1.4rem;background:var(--pale);border:0;border-left:3px solid var(--teal);margin-top:1.9rem}
 .prog-path summary{padding:.28rem 0;font-weight:600}
 .prog-path ol{padding:0;margin:1rem 0 .4rem;list-style:none}
@@ -536,12 +538,13 @@ header .bar{flex-wrap:wrap;padding-top:1.25rem;gap:.45rem}
   <div class="eyebrow">Small-cell lung cancer · N-of-one research</div>
   <div class="sectionhead">
     <h2 id="program-title">Research programs</h2>
-    <button id="print" type="button" class="plain">Print both briefs</button>
+    <button id="print" type="button" class="plain">Print all briefs</button>
   </div>
-  <p class="intro">Which cells persist through treatment? Could an existing medicine reach a vulnerability they share? These two proposed programs draw on the same 50 research questions.</p>
+  <p class="intro">Which cells persist through treatment? Could an existing medicine reach a vulnerability they share? Two proposed programs draw on the same 50 research questions. A third describes the computational work that supports specialist review.</p>
   <div class="program-nav" role="group" aria-label="Jump to a research brief">
     <a href="#single-cell">01 &nbsp; Longitudinal single-cell oncology</a>
     <a href="#repurposing">02 &nbsp; Precision drug repurposing</a>
+    <a href="#pipeline">03 &nbsp; Biocomputational analysis</a>
     <a href="#progress">Progress</a>
   </div>
   <article class="program" id="single-cell" aria-labelledby="sc-title">
@@ -598,11 +601,67 @@ header .bar{flex-wrap:wrap;padding-top:1.25rem;gap:.45rem}
     </div>
     <details class="prog-path"><summary>Explore the five questions for repurposing</summary><ol><li><b>Q1 · Persistence</b><div class="cluster-nav"><a href="#D1-Q1">D1-Q1 · Persistent DNA</a> <a href="#D2-Q1">D2-Q1 · Cell identity</a> <a href="#D7-Q1">D7-Q1 · Residual sites</a></div></li><li><b>Q2 · Mechanism</b><div class="cluster-nav"><a href="#D5-Q2">D5-Q2 · Immune escape</a> <a href="#D6-Q2">D6-Q2 · Selection</a></div></li><li><b>Q3 · Detection</b><div class="cluster-nav"><a href="#D6-Q3">D6-Q3 · Trend change</a> <a href="#D9-Q3">D9-Q3 · Lead time</a></div></li><li><b>Q4 · Vulnerability</b><div class="cluster-nav"><a href="#D3-Q4">D3-Q4 · Neural targets</a> <a href="#D4-Q4">D4-Q4 · Fuel reliance</a> <a href="#D9-Q4">D9-Q4 · Signal value</a> <a href="#D10-Q4">D10-Q4 · Next options</a></div></li><li><b>Q5 · Resilience</b><div class="cluster-nav"><a href="#D8-Q5">D8-Q5 · Strength &amp; goals</a> <a href="#D10-Q5">D10-Q5 · Patient choice</a></div></li></ol></details>
   </article>
+  <article class="program" id="pipeline" aria-labelledby="pl-title">
+    <div class="prog-head">
+      <div class="folio" aria-hidden="true">03</div>
+      <div><p class="phase" data-number="03">Research support · proposed work orders</p>
+      <h3 id="pl-title">Biocomputational analysis and task automation</h3></div>
+    </div>
+    <div class="program-body">
+      <div class="program-ask">
+        <p class="ask">Which imaging and sequencing questions can computation make easier for specialists to review?</p>
+        <p>We run computational tasks as numbered work orders. Each work order has a defined scope, uses data already held for the study and produces review material, such as aligned images, measurements with uncertainty ranges and audit tables. It does not produce a diagnosis.</p>
+        <p>The use cases below fall into three tiers. Specialist review material comes first, followed by computational investigations and then the infrastructure that repeats the work for each new examination.</p>
+        <div class="program-actions">
+          <a class="btn" href="mailto:vk@evolveoncology.org?subject=Biocomputational%20research%20support%20inquiry">Discuss computational methods</a>
+        </div>
+      </div>
+      <div class="reason">
+        <h4>Tier 1 · Review material for specialists</h4>
+        <ol class="usecases">
+          <li><b>Brain target reassessment.</b> Adjacent-slice comparisons around previously measured targets, with tests of registration uncertainty.</li>
+          <li><b>Compartment atlas.</b> A site-by-site visual atlas that separates bone, dural and leptomeningeal compartments and incorporates later report addenda.</li>
+          <li><b>Contrast-enhancement analysis.</b> Within-examination alignment of matched pre- and post-contrast volumes, with controlled subtraction images for specialist review.</li>
+          <li><b>Vertebral-level reconciliation.</b> Reconcile reported levels across MRI, available CT and vertebral counting landmarks.</li>
+          <li><b>Spine longitudinal atlas.</b> Level-by-level comparisons of marrow, canal, epidural and cord regions, with explicit confidence limits.</li>
+          <li><b>Sellar review.</b> Multiplanar reconstructions and matched views that document what routine brain imaging can and cannot resolve.</li>
+        </ol>
+        <h4>Tier 2 · Computational investigations</h4>
+        <ol class="usecases" start="7">
+          <li><b>Registration robustness.</b> Repeat alignment under different starting conditions and sampling to estimate how reliable each projected target is.</li>
+          <li><b>Volumetric measurement.</b> Specialist-confirmed segmentation, volume estimates and uncertainty ranges where image resolution permits.</li>
+          <li><b>Cross-laboratory sequencing reconciliation.</b> Compare duplicate flags, mapping quality, read retention and processing denominators between reports from different laboratories.</li>
+          <li><b>RNA processing audit.</b> Account for differences between raw read counts and primary alignment records.</li>
+          <li><b>Coverage audit.</b> Calculate target-level coverage and technical blind spots once matching assay intervals and reference assemblies are available.</li>
+        </ol>
+        <p class="related">Genomic work stays local, tumor-only and aggregate-only, and runs only under a separately authorized work order.</p>
+        <h4>Tier 3 · Pipeline infrastructure</h4>
+        <ol class="usecases" start="12">
+          <li>A longitudinal MRI comparison pipeline for each subsequent examination.</li>
+          <li>An automated register of discrepancies between signed reports and the images.</li>
+          <li>A central evidence ledger that links each observation to its source, date and confidence.</li>
+          <li>Review packets for each specialty, with annotated images and prioritized questions.</li>
+          <li>Independent verification of numerical and factual claims across the study record.</li>
+        </ol>
+        <h4>Proposed work order sequence</h4>
+        <ol class="workorders">
+          <li><span>WO08</span>Brain target reassessment and registration stress testing</li>
+          <li><span>WO09</span>Bone, dural and leptomeningeal compartment atlas</li>
+          <li><span>WO10</span>Contrast-enhancement analysis</li>
+          <li><span>WO11</span>Whole-spine vertebral-level reconciliation</li>
+          <li><span>WO12</span>Longitudinal imaging infrastructure</li>
+        </ol>
+        <p>We would run WO08 to WO10 together. They address the most consequential open imaging questions with data that already exists. In preliminary checks, rigid registration was adequate for anatomical navigation. That is a workflow check, not a clinical validation.</p>
+        <p class="related">These are research-support capabilities. Clinical interpretation stays with the treating specialists. The ranking reflects demonstrated workflow feasibility. It makes no claim that any model or tool is clinically validated.</p>
+      </div>
+    </div>
+  </article>
   <div class="progress" id="progress">
     <h3>Research progress</h3>
     <div class="milestones">
       <p><time datetime="2026-12-17">17 Dec 2026</time><span>Our <a href="#data">public inventory</a> describes 16 sources, including proposed collections and external references.</span></p>
       <p><time datetime="2026-12-19">19 Dec 2026</time><span>The two draft protocols outline proposed research. They report no study approvals, partnerships or results.</span></p>
+      <p><time datetime="2026-12-23">23 Dec 2026</time><span>We outlined <a href="#pipeline">computational work orders WO08 to WO12</a>. They are proposed and report no clinical findings.</span></p>
     </div>
   </div>
   <p class="research-guard">Research inquiries only. Please omit identifying details, medical records and attachments. See <a href="#collaborate">how to work with us</a> or <a href="#access">how we review access requests</a>.</p>
